@@ -2,31 +2,117 @@
 <html lang="en">
 
 <head>
+  <!-- =========================================
+       BASIC CONFIGURATION
+  ========================================== -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AL Habbai Contracting | Dubai</title>
 
-  <link rel="stylesheet" href="./css/global.css" />
-  <link rel="stylesheet" href="./css/components.css" />
-  <!-- <link rel="stylesheet" href="./css/projectDetailsMenu.css"> -->
-  <link rel="stylesheet" href="./css/style.css" />
-  <link rel="stylesheet" href="./css/home.css" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="author" content="AL Habbai Contracting LLC" />
 
-  <!-- aos library css  -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <!-- =========================================
+       SEO META TAGS
+  ========================================== -->
+  <title>AL Habbai Contracting LLC | Construction Company in Dubai, UAE</title>
 
-  <!-- fav icons -->
+  <meta name="description"
+    content="Al Habbai is a progressively private owned company was established in Dubai in 1993 by Al Habbai Family and represented by CEO M r. Ali Al Habbai" />
+
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <link rel="canonical" href="https://alhabbaicontracting.com/" />
+
+  <!-- =========================================
+       OPEN GRAPH (FACEBOOK, WHATSAPP, LINKEDIN)
+  ========================================== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="AL Habbai Contracting LLC" />
+
+  <meta property="og:title" content="AL Habbai Contracting LLC | Construction Company in Dubai, UAE" />
+
+  <meta property="og:description"
+    content="Established in 1993, AL Habbai Contracting delivers construction, MEP and engineering solutions across the UAE." />
+
+  <meta property="og:url" content="https://alhabbaicontracting.com/" />
+
+  <meta property="og:image" content="https://alhabbaicontracting.com/assets/images/og-image.jpg" />
+
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- =========================================
+       TWITTER / X
+  ========================================== -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta name="twitter:title" content="AL Habbai Contracting LLC | Dubai, UAE" />
+
+  <meta name="twitter:description" content="Construction, MEP and engineering solutions across the UAE since 1993." />
+
+  <meta name="twitter:image" content="https://alhabbaicontracting.com/assets/images/og-image.jpg" />
+
+  <!-- =========================================
+       FAVICON
+  ========================================== -->
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <!-- aos script -->
+  <!-- =========================================
+       PERFORMANCE OPTIMIZATION
+  ========================================== -->
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+
+  <!-- =========================================
+       CSS FILES
+  ========================================== -->
+
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="./css/global.css" />
+  <!-- Reusable Components -->
+  <link rel="stylesheet" href="./css/components.css" />
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Homepage Styles -->
+  <link rel="stylesheet" href="./css/home.css" />
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- =========================================
+       STRUCTURED DATA (ORGANIZATION)
+  ========================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AL Habbai Contracting LLC",
+    "url": "https://alhabbaicontracting.com/",
+    "logo": "https://alhabbaicontracting.com/assets/images/logo.png",
+    "foundingDate": "1993",
+    "telephone": "+97142628388",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    }
+  }
+  </script>
+
+  <!-- =========================================
+       JAVASCRIPT FILES
+  ========================================== -->
+
+  <!-- AOS Animation Library -->
   <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
 
+  <!-- Main JavaScript -->
   <script src="./js/main.js" defer></script>
-  <!-- NEW: replaces counter.js + owl carousel -->
+
+  <!-- Homepage JavaScript -->
   <script src="./js/home.js" defer></script>
 
   <style>
@@ -812,7 +898,7 @@
               </li>
 
               <li>
-                <a href="#">
+                <a href="https://www.youtube.com/@alhabbaicontracting5002" target="_blank">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                     stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
                     <path
@@ -832,33 +918,17 @@
   <!-- WhatsApp / email here if needed -->
 
 
-<!-- Floating Email Button - Left Side -->
-<div class="fab fab--left">
-  <button
-    class="fab__btn fab__btn--email"
-    id="emailPickerButton"
-    type="button"
-    aria-label="Choose email application"
-    aria-haspopup="dialog"
-    aria-controls="emailPickerModal"
-    data-label="Send us an email"
-  >
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="26"
-      height="26"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <rect x="3" y="5" width="18" height="14" rx="2" />
-      <path d="m3 7 9 6 9-6" />
-    </svg>
-  </button>
-</div>
+  <!-- Floating Email Button - Left Side -->
+  <div class="fab fab--left">
+    <button class="fab__btn fab__btn--email" id="emailPickerButton" type="button" aria-label="Choose email application"
+      aria-haspopup="dialog" aria-controls="emailPickerModal" data-label="Send us an email">
+      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3 7 9 6 9-6" />
+      </svg>
+    </button>
+  </div>
 
 
 

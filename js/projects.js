@@ -14,6 +14,8 @@ const AUTOPLAY_INTERVAL = 9000; // ms each project slide stays on screen
 ========================================= */
 
 const projectsList = document.getElementById("projectsList");
+const projectSearch = document.getElementById("projectSearch");
+let searchTimer;
 const projectTypeFilter = document.getElementById("projectTypeFilter");
 const statusButtons = [...document.querySelectorAll(".projects-toolbar .status-btn")];
 let activeStatus = ""; // "", "Running" or "Completed"
@@ -357,11 +359,40 @@ function initCarousel() {
 }
 
 /* =========================================
+   SEARCH MATCH
+   Every typed word must be found somewhere in the project.
+========================================= */
+
+function matchesSearch(project, query) {
+    if (!query) return true;
+
+    const number = String(getProjectNumber(project));
+
+    const haystack = normalizeText([
+        project.title,
+        number,
+        number.replace(/-/g, ""), // so "P096" also finds "P-096"
+        project.projectLocation,
+        project.area,
+        project.fullAddress,
+        project.projectType,
+        project.projectDescription,
+        project.client,
+        project.consultant
+    ].join(" "));
+
+    return query.split(" ").every(word => haystack.includes(word));
+}
+
+/* =========================================
    SEARCH, FILTER AND SORT
 ========================================= */
 
 function applyFilters() {
 
+    clearTimeout(searchTimer);
+
+    const query = normalizeText(projectSearch?.value);
     const type = normalizeText(projectTypeFilter?.value);
     const status = normalizeText(activeStatus);
     const location = normalizeText(projectLocationFilter?.value);
@@ -378,6 +409,7 @@ function applyFilters() {
         );
 
         return (
+            matchesSearch(project, query) &&
             (!type || normalizeText(project.projectType) === type) &&
             (!status || projectStatus === status) &&
             (!location || projectLocation === location)
@@ -460,6 +492,7 @@ function renderProjects() {
 
 function resetFilters() {
 
+    if (projectSearch) projectSearch.value = "";
     if (projectTypeFilter) projectTypeFilter.value = "";
     setActiveStatus("");
     if (projectLocationFilter) projectLocationFilter.value = "";
@@ -514,6 +547,12 @@ statusButtons.forEach(btn => {
         control.addEventListener("change", applyFilters);
 
     });
+
+/* wait until typing pauses, so the carousel isn't rebuilt on every key */
+projectSearch?.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 250);
+});
 
 /* =========================================
    LOAD PROJECT DATA

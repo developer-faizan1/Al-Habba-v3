@@ -589,38 +589,78 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 10px;
   flex: none;
   height: 50px;
-  padding: 0 22px;
-  font: inherit;
+  padding: 0 22px 0 8px;
+  font-family: Raleway;
   font-size: 15px;
   font-weight: 600;
-  color: #fff;
-  background: #1a665e;
-  border: 0;
-  border-radius: 14px;
+  white-space: nowrap;
+  color: #1a665e;
+  background: #edf4f3;
+  border: 1px solid #c5dbd8;
+  border-radius: 999px;
   cursor: pointer;
   transition:
+    color 0.3s ease,
     background 0.3s ease,
+    border-color 0.3s ease,
     transform 0.3s ease,
     box-shadow 0.3s ease;
 }
 
+/* empty-state button has no icon */
+.projects-section .projects-empty .clear-filters {
+  padding: 0 22px;
+}
+
+/* round icon badge */
 .projects-section .clear-filters svg {
-  width: 18px;
-  height: 18px;
+  box-sizing: border-box;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  color: #fff;
+  background: #1a665e;
+  border-radius: 50%;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2;
+  stroke-width: 2.2;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
 .projects-section .clear-filters:hover {
-  background: var(--green-1);
+  color: #fff;
+  background: #1a665e;
+  border-color: #1a665e;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 8px 20px rgba(26, 102, 94, 0.3);
+}
+
+.projects-section .clear-filters:hover svg {
+  color: #1a665e;
+  background: #fff;
+}
+
+.projects-section .clear-filters:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.projects-section .clear-filters:focus-visible {
+  outline: 2px solid #1a6469;
+  outline-offset: 2px;
+}
+
+/* ---------- Search bar ---------- */
+.projects-section .toolbar-search {
+  flex: 2 1 240px;
+  cursor: text;
+}
+
+.projects-section .toolbar-search input::placeholder {
+  color: #6b7280;
 }
 
 @media (max-width: 768px) {
@@ -765,9 +805,15 @@
   transform: rotate(180deg);
 }
 
-/* Clear filters - funnel wiggles */
-.projects-section .clear-filters:hover .icon-funnel {
+/* Search - magnifier wiggles */
+.projects-section .toolbar-control:hover .icon-search,
+.projects-section .toolbar-control:focus-within .icon-search {
   animation: iconWiggle 0.6s ease-in-out;
+}
+
+/* Clear filters - arrow spins back */
+.projects-section .clear-filters:hover .icon-reset {
+  transform: rotate(-360deg);
 }
 
 /* Running - clock hands spin (hover + while active) */
@@ -889,6 +935,9 @@
 }
 .projects-section .projects-toolbar > *:nth-child(6) {
   animation-delay: 0.4s;
+}
+.projects-section .projects-toolbar > *:nth-child(7) {
+  animation-delay: 0.47s;
 }
 
 @keyframes toolbarIn {
@@ -1051,5 +1100,33 @@
 
   .pc-title {
     font-size: 17px;
+  }
+}
+
+/* =========================================
+   DESKTOP: whole toolbar stays on one line
+========================================= */
+@media (min-width: 1100px) {
+  .projects-section .projects-toolbar {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+  .projects-section .toolbar-search {
+    flex: 1.6 1 0;
+  }
+  .projects-section .toolbar-control {
+    flex: 1 1 0;
+    gap: 8px;
+    padding: 0 12px;
+  }
+  .projects-section .toolbar-control input,
+  .projects-section .toolbar-control select {
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+  .projects-section .status-btn {
+    flex: 0 0 auto;
+    gap: 8px;
+    padding: 0 14px;
   }
 }

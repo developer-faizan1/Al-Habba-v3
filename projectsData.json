@@ -40,6 +40,9 @@
     "slug": "P-215 PROPOSED MIXED USE DEVELOPMENT",
     "title": "Proposed Mixed Use Development",
     "image": "assets/images/running/215.jpg",
+    "images" : [
+      "assets/images/running/215u1.jpg"
+    ],
     "projectValue": "AED 400,300,000",
     "client": "M/S. Srg Holding Limited",
     "consultant": "M/S. Loci Architecture & Design",
@@ -48,7 +51,7 @@
     "completionDate": "Under Construction",
     "status": "Running Project",
     "progress": {
-      "overall": 6
+      "overall": 17
     },
     "projectType": "Mixed Use",
     "projectDescription": "Proposed Mixed Use Development",
@@ -594,6 +597,10 @@
     "slug": "P-212 (G+2P+7F+R) Hotel Building",
     "title": "Hotel Building",
     "image": "assets/images/running/212.jpg",
+    "images": [
+      "assets/images/running/212u1.jpg",
+      "assets/images/running/212u2.jpg"
+    ],
     "projectValue": "AED 82,000,000",
     "client": "M/S. Central One Properties LLC",
     "consultant": "M/s RIMAL Engineering Consultant",
@@ -602,7 +609,7 @@
     "completionDate": "Under Construction",
     "status": "Running Project",
     "progress": {
-      "overall": 30
+      "overall": 22
     },
     "projectType": "Hotel",
     "projectDescription": "G+2P+7F+R - Hotel Tower",
@@ -625,12 +632,13 @@
     "slug": "P-211 (G+2P+14F+R) RESIDENTIAL BUILDING",
     "title": "Residential Building",
     "image": [
-      "assets/images/running/211v2.jpg",
-      "assets/images/running/211v1.jpg"
+      "assets/images/running/211v2.jpg"
     ],
     "images": [
       "assets/images/running/211v2.jpg",
-      "assets/images/running/211v1.jpg"
+      "assets/images/running/211v1.jpg",
+      "assets/images/running/211u1.jpeg",
+      "assets/images/running/211u2.jpeg"
     ],
     "projectValue": "AED 113,000,000",
     "client": "M/S Ahmed Al Ansari Real Estate Development L.L.C",
@@ -640,7 +648,7 @@
     "completionDate": "Under Construction",
     "status": "Running Project",
     "progress": {
-      "overall": 60
+      "overall": 43
     },
     "projectType": "Residential",
     "projectDescription": "G+2P+14F+R - Residential Building",
@@ -671,7 +679,7 @@
     "completionDate": "Under Construction",
     "status": "Running Project",
     "progress": {
-      "overall": 70
+      "overall": 63
     },
     "projectType": "Residential",
     "projectDescription": "1B+G+1P+9F+R - Residential Building",
@@ -707,7 +715,7 @@
     "completionDate": "Under Construction",
     "status": "Running Project",
     "progress": {
-      "overall": 40
+      "overall": 28
     },
     "projectType": "Headquarters",
     "projectDescription": "Al Habbai Headquarters",
@@ -730,12 +738,13 @@
     "slug": "P-208 (UG+GF+2P+8 Floors) RESIDENTIAL BUILDING",
     "title": "Residential Building",
     "image": [
-      "assets/images/running/208v1.jpg",
-      "assets/images/running/208v2.jpg"
+      "assets/images/running/208v1.jpg"
     ],
     "images": [
       "assets/images/running/208v1.jpg",
-      "assets/images/running/208v2.jpg"
+      "assets/images/running/208v2.jpg",
+      "assets/images/running/208u1.jpg",
+      "assets/images/running/208u2.jpeg"
     ],
     "projectValue": "AED 130,000,000",
     "client": "M/S. Al Anwar Investment LLC",
@@ -745,7 +754,7 @@
     "completionDate": "Under Construction",
     "status": "Running Project",
     "progress": {
-      "overall": 55
+      "overall": 64
     },
     "projectType": "Residential",
     "projectDescription": "(UG+GF+2P+8 Floors) Residential Building",
@@ -776,7 +785,7 @@
     "completionDate": "",
     "status": "Running Project",
     "progress": {
-      "overall": 60
+      "overall": 26
     },
     "projectType": "Building",
     "projectDescription": "SRG JVC - G+3P+16 + R)",

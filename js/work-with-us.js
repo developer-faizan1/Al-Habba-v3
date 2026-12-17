@@ -1,170 +1,420 @@
 (() => {
-  /* =========================================================
-     EMAILJS SETTINGS  –  replace with your own values
-     (EmailJS dashboard → Account → API keys / Email Services / Email Templates)
-     ========================================================= */
-  const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';
-  const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';
-  const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
-
-  if (window.emailjs) emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
-
-  const form   = document.getElementById('cfForm');
-  const panels = [...form.querySelectorAll('.cf-panel')];
-  const steps  = [...document.querySelectorAll('#cfSteps .cf-step')];
-  const fill   = document.getElementById('cfFill');
-  const stepper= document.getElementById('cfSteps');
-  const prev   = document.getElementById('cfPrev');
-  const next   = document.getElementById('cfNext');
-  const nextTx = document.getElementById('cfNextTxt');
-  const card   = document.getElementById('cfCard');
-  const success= document.getElementById('cfSuccess');
-  let cur = 0;
-
-  /* entrance animation */
-  new IntersectionObserver((e, o) => {
-    e.forEach(x => { if (x.isIntersecting) { card.classList.add('is-in'); o.disconnect(); } });
-  }, { threshold: .1 }).observe(card);
-
-  /* selects: float label once a value is chosen */
-  form.querySelectorAll('select').forEach(s => {
-    const f = s.closest('.cf-field');
-    const sync = () => f.classList.toggle('has-value', !!s.value);
-    s.addEventListener('change', sync); sync();
-  });
-
-  /* validation */
-  const validators = {
-    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),
-    tel:   v => /^[+\d][\d\s\-()]{6,}$/.test(v),
-    number:(v, el) => v !== '' && +v >= +(el.min || -Infinity) && +v <= +(el.max || Infinity)
-  };
-  function validField(el) {
-    const wrap = el.closest('.cf-field');
-    const v = el.value.trim();
-    let ok = true;
-    if (el.required && !v) ok = false;
-    else if (v && validators[el.type] && !validators[el.type](v, el)) ok = false;
-    wrap.classList.toggle('is-error', !ok);
-    return ok;
-  }
-  form.querySelectorAll('input,select,textarea').forEach(el => {
-    el.addEventListener('blur',  () => el.closest('.cf-field') && validField(el));
-    el.addEventListener('input', () => el.closest('.cf-field')?.classList.remove('is-error'));
-  });
-  function validPanel(i) {
-    let ok = true;
-    panels[i].querySelectorAll('input:not([type=file]),select,textarea').forEach(el => { if (!validField(el)) ok = false; });
-    return ok;
-  }
-
-  /* wrap step numbers so they can animate */
-  steps.forEach(s => {
-    const dot = s.querySelector('.cf-step__dot');
-    if (!dot.querySelector('.cf-step__num')) dot.innerHTML = `<span class="cf-step__num">${dot.textContent.trim()}</span>`;
-  });
-
-  /* navigation */
-  function setProgress(i) {
-    steps.forEach((s, k) => {
-      const wasActive = s.classList.contains('is-active');
-      const wasDone   = s.classList.contains('is-done');
-      const nowActive = k === i, nowDone = k < i;
-      // re-trigger the pop animation only when the state really changes
-      if ((nowActive && !wasActive) || (nowDone && !wasDone)) {
-        const dot = s.querySelector('.cf-step__dot');
-        dot.style.animation = 'none'; void dot.offsetWidth; dot.style.animation = '';
-      }
-      s.classList.toggle('is-active', nowActive);
-      s.classList.toggle('is-done', nowDone);
-    });
-    const off = steps[0].offsetWidth / 2;
-    stepper.style.setProperty('--off', off + 'px');
-    fill.style.width = ((stepper.clientWidth - off * 2) * (i / (steps.length - 1))) + 'px';
-  }
-  function go(i, back) {
-    panels.forEach(p => p.classList.remove('is-active', 'is-back'));
-    panels[i].classList.add('is-active');
-    panels[i].classList.toggle('is-back', !!back);
-    cur = i;
-    setProgress(i);
-    prev.hidden = i === 0;
-    nextTx.textContent = i === panels.length - 1 ? 'Submit Application' : 'Continue';
-    if (i > 0 || back) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-  window.addEventListener('resize', () => setProgress(cur));
-
-  /* submit with EmailJS */
-  async function sendApplication() {
-    if (!window.emailjs) throw new Error('EmailJS SDK not loaded');
-    // sendForm reads every input's `name` attribute → use {{name}}, {{email}}, {{post_applied_for}} ... in your template
-    await emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form);
-  }
-
-  next.addEventListener('click', async () => {
-    if (!validPanel(cur)) return;
-    if (cur < panels.length - 1) return go(cur + 1);
-
-    next.classList.add('is-loading');
-    try {
-      await sendApplication();
-      form.style.display = 'none';
-      stepper.style.display = 'none';
-      success.classList.add('is-active');
-      card.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    } catch (err) {
-      console.error('EmailJS error:', err);
-      alert('Sorry, something went wrong. Please try again.');
-    } finally {
-      next.classList.remove('is-loading');
+    /* =========================================================
+       FORMINIT CONFIGURATION
+    ========================================================= */
+    const FORMINIT_FORM_ID = 'khbsxpqwkp9';
+    const forminit = new Forminit();
+    const form = document.getElementById('cfForm');
+    if (!form) {
+        console.error('Application form not found.');
+        return;
     }
-  });
-  prev.addEventListener('click', () => cur > 0 && go(cur - 1, true));
 
-  document.getElementById('cfAgain').addEventListener('click', () => {
-    form.reset();
-    form.querySelectorAll('select').forEach(s => s.dispatchEvent(new Event('change')));
-    resetFile();
-    success.classList.remove('is-active');
-    form.style.display = '';
-    stepper.style.display = '';
-    go(0, true);
-  });
+    const panels = [...form.querySelectorAll('.cf-panel')];
+    const steps = [...document.querySelectorAll('#cfSteps .cf-step')];
+    const fill = document.getElementById('cfFill');
+    const stepper = document.getElementById('cfSteps');
+    const prev = document.getElementById('cfPrev');
+    const next = document.getElementById('cfNext');
+    const nextTx = document.getElementById('cfNextTxt');
+    const card = document.getElementById('cfCard');
+    const success = document.getElementById('cfSuccess');
+    const drop = document.getElementById('cfDrop');
+    const file = document.getElementById('cv');
+    const fTitle = document.getElementById('cfFileTitle');
+    const fName = document.getElementById('cfFileName');
+    const fRemove = document.getElementById('cfFileRemove');
+    const defaultName = fName.textContent;
+    let cur = 0;
+    let isSubmitting = false;
+    const MAX_SIZE = 500 * 1024;
 
-  /* Enter moves forward instead of submitting */
-  form.addEventListener('keydown', e => {
-    if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') { e.preventDefault(); next.click(); }
-  });
+    /* =========================================================
+       RESET CV
+    ========================================================= */
+    function resetFile() {
+        file.value = '';
+        drop.classList.remove('has-file', 'is-over');
+        fTitle.textContent = 'Upload your CV';
+        fName.textContent = defaultName;
+    }
 
-  /* CV drop zone */
-  const drop = document.getElementById('cfDrop');
-  const file = document.getElementById('cv');
-  const fTitle = document.getElementById('cfFileTitle');
-  const fName  = document.getElementById('cfFileName');
-  const fRemove= document.getElementById('cfFileRemove');
-  const defaultName = fName.textContent;
-  const MAX_MB = 5;
-  function resetFile() { file.value = ''; drop.classList.remove('has-file'); fTitle.textContent = 'Upload your CV'; fName.textContent = defaultName; }
-  file.addEventListener('change', () => {
-    const f = file.files[0];
-    if (!f) return resetFile();
-    if (f.size > MAX_MB * 1024 * 1024) { alert(`File is larger than ${MAX_MB} MB.`); return resetFile(); }
-    drop.classList.add('has-file');
-    fTitle.textContent = 'CV attached';
-    fName.textContent = `${f.name} · ${(f.size / 1024 / 1024).toFixed(2)} MB`;
-  });
-  fRemove.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); resetFile(); });
-  ['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('is-over'); }));
-  ['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, () => drop.classList.remove('is-over')));
+    /* =========================================================
+       ENTRANCE ANIMATION
+    ========================================================= */
+    new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                card.classList.add('is-in');
+                observer.disconnect();
+            }
+        });
+    }, { threshold: 0.1 }).observe(card);
 
-  /* button ripple */
-  document.querySelectorAll('.cf-btn').forEach(b => b.addEventListener('click', e => {
-    const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height);
-    const d = document.createElement('span');
-    d.className = 'cf-ripple';
-    d.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
-    b.appendChild(d); setTimeout(() => d.remove(), 600);
-  }));
+    /* =========================================================
+       SELECT FLOAT LABEL
+    ========================================================= */
+    form.querySelectorAll('select').forEach(select => {
+        const field = select.closest('.cf-field');
+        const sync = () => {
+            field.classList.toggle('has-value', !!select.value);
+        };
+        select.addEventListener('change', sync);
+        sync();
+    });
 
-  go(0);
+    /* =========================================================
+       FIELD VALIDATION
+    ========================================================= */
+    const validators = {
+        email: value =>
+            /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value),
+        tel: value =>
+            /^[+\d][\d\s\-()]{6,}$/.test(value),
+        number: (value, element) =>
+            value !== '' &&
+            +value >= +(element.min || -Infinity) &&
+            +value <= +(element.max || Infinity)
+    };
+
+    function validField(element) {
+        const wrap = element.closest('.cf-field');
+        const value = element.value.trim();
+        let valid = true;
+        if (element.required && !value) {
+            valid = false;
+        } else if (
+            value &&
+            validators[element.type] &&
+            !validators[element.type](value, element)
+        ) {
+            valid = false;
+        }
+        if (wrap) {
+            wrap.classList.toggle('is-error', !valid);
+        }
+        return valid;
+    }
+
+    /* =========================================================
+       FIELD EVENT LISTENERS
+    ========================================================= */
+    form.querySelectorAll('input, select, textarea')
+        .forEach(element => {
+            element.addEventListener('blur', () => {
+                if (element.closest('.cf-field')) {
+                    validField(element);
+                }
+            });
+            element.addEventListener('input', () => {
+                element.closest('.cf-field')
+                    ?.classList.remove('is-error');
+            });
+            element.addEventListener('change', () => {
+                element.closest('.cf-field')
+                    ?.classList.remove('is-error');
+            });
+        });
+
+    /* =========================================================
+       VALIDATE CURRENT PANEL
+    ========================================================= */
+    function validPanel(index) {
+        let valid = true;
+        panels[index].querySelectorAll(
+            'input:not([type=file]), select, textarea'
+        ).forEach(element => {
+            if (!validField(element)) {
+                valid = false;
+            }
+        });
+        return valid;
+    }
+
+    /* =========================================================
+       CV VALIDATION
+    ========================================================= */
+    function validCV() {
+        const selectedFile = file.files[0];
+        if (!selectedFile) {
+            alert('Please upload your CV.');
+            return false;
+        }
+        if (
+            selectedFile.type !== 'application/pdf' ||
+            !selectedFile.name.toLowerCase().endsWith('.pdf')
+        ) {
+            alert('Only PDF files are allowed.');
+            resetFile();
+            return false;
+        }
+
+        if (selectedFile.size > MAX_SIZE) {
+            alert('Your CV must be under 500 KB.');
+            resetFile();
+            return false;
+        }
+        return true;
+    }
+
+    /* =========================================================
+       WRAP STEP NUMBERS
+    ========================================================= */
+    steps.forEach(step => {
+        const dot = step.querySelector('.cf-step__dot');
+        if (!dot.querySelector('.cf-step__num')) {
+            dot.innerHTML =
+                `<span class="cf-step__num">${dot.textContent.trim()}</span>`;
+        }
+    });
+
+
+    /* =========================================================
+       PROGRESS BAR
+    ========================================================= */
+    function setProgress(index) {
+        steps.forEach((step, key) => {
+            const wasActive = step.classList.contains('is-active');
+            const wasDone = step.classList.contains('is-done');
+            const nowActive = key === index;
+            const nowDone = key < index;
+            if (
+                (nowActive && !wasActive) ||
+                (nowDone && !wasDone)
+            ) {
+                const dot = step.querySelector('.cf-step__dot');
+                dot.style.animation = 'none';
+                void dot.offsetWidth;
+                dot.style.animation = '';
+            }
+            step.classList.toggle('is-active', nowActive);
+            step.classList.toggle('is-done', nowDone);
+        });
+        const offset = steps[0].offsetWidth / 2;
+        stepper.style.setProperty('--off', offset + 'px');
+        const progress =
+            (stepper.clientWidth - offset * 2) *
+            (index / (steps.length - 1));
+        fill.style.width = progress + 'px';
+    }
+
+    /* =========================================================
+       CHANGE PANEL
+    ========================================================= */
+    function go(index, back = false) {
+        panels.forEach(panel => {
+            panel.classList.remove('is-active', 'is-back');
+        });
+        panels[index].classList.add('is-active');
+        panels[index].classList.toggle('is-back', !!back);
+        cur = index;
+        setProgress(index);
+        prev.hidden = index === 0;
+        nextTx.textContent =
+            index === panels.length - 1
+                ? 'Submit Application'
+                : 'Continue';
+        if (index > 0 || back) {
+            card.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    }
+
+    /* =========================================================
+       RESIZE
+    ========================================================= */
+    window.addEventListener('resize', () => {
+        setProgress(cur);
+    });
+
+    /* =========================================================
+       FORMINIT SUBMISSION
+    ========================================================= */
+    async function submitApplication() {
+        if (isSubmitting) return;
+        if (!validPanel(cur)) return;
+        // Move to next step
+        if (cur < panels.length - 1) {
+            go(cur + 1);
+            return;
+        }
+        // Validate CV
+        if (!validCV()) return;
+        if (!FORMINIT_FORM_ID) {
+            alert('Please add your Forminit Form ID.');
+            return;
+        }
+        isSubmitting = true;
+        next.classList.add('is-loading');
+        next.disabled = true;
+        nextTx.textContent = 'Submitting...';
+        try {
+            const formData = new FormData(form);
+            const { data, error } = await forminit.submit(
+                FORMINIT_FORM_ID,
+                formData
+            );
+            if (error) {
+                throw new Error(error.message || 'Submission failed.');
+            }
+            // Show success screen
+            form.style.display = 'none';
+            stepper.style.display = 'none';
+            success.classList.add('is-active');
+        } catch (error) {
+            alert(
+                error.message ||
+                'Unable to submit your application. Please try again.'
+            );
+            isSubmitting = false;
+            next.disabled = false;
+            next.classList.remove('is-loading');
+            nextTx.textContent = 'Submit Application';
+        }
+    }
+    next.addEventListener('click', submitApplication);
+
+    /* =========================================================
+       PREVIOUS BUTTON
+    ========================================================= */
+    prev.addEventListener('click', () => {
+        if (cur > 0 && !isSubmitting) {
+            go(cur - 1, true);
+        }
+    });
+
+
+    /* =========================================================
+       SUCCESS / RESET BUTTON
+    ========================================================= */
+    const again = document.getElementById('cfAgain');
+    if (again) {
+        again.addEventListener('click', () => {
+            form.reset();
+            form.querySelectorAll('select').forEach(select => {
+                select.dispatchEvent(new Event('change'));
+            });
+            form.querySelectorAll('.cf-field').forEach(field => {
+                field.classList.remove('is-error');
+            });
+            resetFile();
+            success.classList.remove('is-active');
+            form.style.display = '';
+            stepper.style.display = '';
+            isSubmitting = false;
+            next.disabled = false;
+            next.classList.remove('is-loading');
+            go(0, true);
+        });
+    }
+
+
+    /* =========================================================
+       ENTER KEY NAVIGATION
+    ========================================================= */
+    form.addEventListener('keydown', event => {
+        if (
+            event.key === 'Enter' &&
+            event.target.tagName !== 'TEXTAREA'
+        ) {
+            event.preventDefault();
+            if (!isSubmitting) {
+                next.click();
+            }
+        }
+    });
+
+
+    /* =========================================================
+       CV FILE SELECTION
+    ========================================================= */
+    file.addEventListener('change', () => {
+        const selectedFile = file.files[0];
+        if (!selectedFile) {
+            resetFile();
+            return;
+        }
+        if (
+            selectedFile.type !== 'application/pdf' ||
+            !selectedFile.name.toLowerCase().endsWith('.pdf')
+        ) {
+            alert('Please upload a PDF file only.');
+            resetFile();
+            return;
+        }
+        if (selectedFile.size > MAX_SIZE) {
+            alert('Your CV must be under 500 KB.');
+            resetFile();
+            return;
+        }
+        drop.classList.add('has-file');
+        fTitle.textContent = 'CV attached';
+        fName.textContent =
+            `${selectedFile.name} · ${(selectedFile.size / 1024).toFixed(0)} KB`;
+    });
+
+
+    /* =========================================================
+       REMOVE CV
+    ========================================================= */
+    fRemove.addEventListener('click', event => {
+        event.preventDefault();
+        event.stopPropagation();
+        resetFile();
+    });
+
+
+    /* =========================================================
+       DRAG & DROP
+    ========================================================= */
+    ['dragenter', 'dragover'].forEach(eventName => {
+        drop.addEventListener(eventName, event => {
+            event.preventDefault();
+            drop.classList.add('is-over');
+        });
+    });
+    ['dragleave', 'drop'].forEach(eventName => {
+        drop.addEventListener(eventName, event => {
+            event.preventDefault();
+            drop.classList.remove('is-over');
+        });
+    });
+
+    drop.addEventListener('drop', event => {
+        const droppedFile = event.dataTransfer.files[0];
+        if (!droppedFile) return;
+        const dataTransfer = new DataTransfer();
+        dataTransfer.items.add(droppedFile);
+        file.files = dataTransfer.files;
+        file.dispatchEvent(
+            new Event('change', { bubbles: true })
+        );
+    });
+
+
+    /* =========================================================
+       BUTTON RIPPLE
+    ========================================================= */
+    document.querySelectorAll('.cf-btn').forEach(button => {
+        button.addEventListener('click', event => {
+            const rect = button.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const ripple = document.createElement('span');
+            ripple.className = 'cf-ripple';
+            ripple.style.cssText =
+                `width:${size}px;height:${size}px;` +
+                `left:${event.clientX - rect.left - size / 2}px;` +
+                `top:${event.clientY - rect.top - size / 2}px`;
+            button.appendChild(ripple);
+            setTimeout(() => ripple.remove(), 600);
+        });
+    });
+    /* =========================================================
+       INITIALIZE FORM
+    ========================================================= */
+    go(0);
 })();
+
+

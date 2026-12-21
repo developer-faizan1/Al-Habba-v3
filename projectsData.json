@@ -968,8 +968,8 @@
     "fullAddress": "Jumeirah Garden City, Dubai",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.22160382225258,
+    "longitude":  55.278517281116144
   },
   {
     "id": 173,
@@ -1496,8 +1496,8 @@
     "fullAddress": "Al Barsha 4th (JVC), Dubai",
     "area": "Al Barsha 4th (JVC)",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.053795,
+    "longitude": 55.201219
   },
   {
     "id": 143,

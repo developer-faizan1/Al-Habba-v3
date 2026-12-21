@@ -704,3 +704,126 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================
+   PROFESSIONAL POLISH (delete this block to undo)
+========================================================== */
+
+/* Slimmer header */
+.map-header {
+  height: 68px;
+  padding: 10px 24px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(16, 45, 42, 0.08);
+}
+
+.map-wrapper {
+  padding-top: 68px;
+}
+
+.map-back-btn {
+  padding: 10px 18px;
+  border-color: var(--border);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.map-btn {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.map-btn:hover {
+  transform: none;
+}
+
+.map-back-btn:focus-visible,
+.map-btn:focus-visible {
+  outline: 3px solid var(--green-2);
+  outline-offset: 2px;
+}
+
+/* Calmer base map so the pins stand out */
+.leaflet-tile-pane {
+  filter: saturate(0.6) brightness(1.03);
+}
+
+/* Smaller, cleaner pins (scaled around the existing anchor) */
+.custom-pin {
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.25));
+  transition: scale 0.15s ease;
+}
+
+.pin-shape {
+  border-width: 2px;
+}
+
+.custom-pin {
+  scale: 0.88;
+}
+
+.project-marker-wrapper:hover,
+.project-marker-wrapper:focus {
+  z-index: 10000 !important;
+}
+
+.project-marker-wrapper:hover .custom-pin,
+.project-marker-wrapper:focus .custom-pin {
+  scale: 1.12;
+}
+
+/* Labels appear only on hover, which removes the clutter */
+.pin-label {
+  top: auto;
+  bottom: 46px;
+  background: #17302f;
+  color: #fff;
+  border: none;
+  font-size: 11px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.project-marker-wrapper:hover .pin-label,
+.project-marker-wrapper:focus .pin-label {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Matching controls */
+.leaflet-control-zoom,
+.map-legend,
+.map-help {
+  border-radius: 10px !important;
+  box-shadow: 0 2px 10px rgba(16, 45, 42, 0.14) !important;
+}
+
+.map-legend {
+  top: 84px;
+  right: 20px;
+  font-size: 12px;
+}
+
+.map-help {
+  right: 20px;
+}
+
+@media (max-width: 700px) {
+  .map-header {
+    height: 60px;
+    padding: 8px 12px;
+  }
+
+  .map-wrapper {
+    padding-top: 60px;
+  }
+
+  .map-legend {
+    top: 72px;
+    right: 12px;
+    font-size: 11px;
+  }
+}

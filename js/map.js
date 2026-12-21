@@ -31,11 +31,11 @@ const $ = (id) => document.getElementById(id);
 
 const map = L.map("map", {
   zoomControl: true,
-  minZoom: 9,
-  maxZoom: 19,
+  minZoom: 2,
+  maxZoom: 22,
   scrollWheelZoom: true,
-  zoomSnap: 0.5,
-  zoomDelta: 0.5
+  zoomSnap: 1,
+  zoomDelta: 1
 }).setView([25.2048, 55.2708], 11);
 
 
@@ -61,7 +61,8 @@ window.addEventListener("resize", () => {
 const streetLayer = L.tileLayer(
   "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
   {
-    maxZoom: 19,
+    maxZoom: 22,
+    maxNativeZoom: 19,
     attribution: "&copy; OpenStreetMap contributors"
   }
 );
@@ -74,7 +75,8 @@ const streetLayer = L.tileLayer(
 const satelliteLayer = L.tileLayer(
   "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
   {
-    maxZoom: 19,
+    maxZoom: 22,
+    maxNativeZoom: 19,
     attribution: "Tiles &copy; Esri"
   }
 );

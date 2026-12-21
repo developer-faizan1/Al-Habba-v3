@@ -145,7 +145,7 @@ const images = [
   },
   {
     projectNumber: "95",
-    slug: "P-095 (2B+G+15) RESIDENTIAL COMMERCIAL BUILDING",
+    slug: "P-95 (2B+G+15) RESIDENTIAL COMMERCIAL BUILDING",
     src: ["../assets/images/comm_&_residential/95.jpg", "../assets/images/comm_&_residential/95v2.jpg"],
   },
   {
@@ -161,7 +161,7 @@ const images = [
   {
     projectNumber: "117",
     slug: "P-117 (2B+G+11+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/117v1.jpg","../assets/images/comm_&_residential/117v2.jpg"],
+    src: ["../assets/images/comm_&_residential/117v1.jpg", "../assets/images/comm_&_residential/117v2.jpg"],
   },
 
   {
@@ -171,23 +171,23 @@ const images = [
   },
   {
     projectNumber: "77",
-    slug: "P-077 (B+G+UG+12) Commercial & Residential Building",
-    src: ["../assets/images/comm_&_residential/77.jpg","../assets/images/comm_&_residential/77v2.jpg"],
+    slug: "P-77 (B+G+UG+12) Commercial & Residential Building",
+    src: ["../assets/images/comm_&_residential/77.jpg", "../assets/images/comm_&_residential/77v2.jpg"],
   },
   {
     projectNumber: "133",
     slug: "P-133 (B+G+7+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/133.jpg","../assets/images/comm_&_residential/133v2.jpg"],
+    src: ["../assets/images/comm_&_residential/133.jpg", "../assets/images/comm_&_residential/133v2.jpg"],
   },
   {
     projectNumber: "177",
     slug: "P-177 PROPOSED (B+G+13+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/177v2.jpg","../assets/images/comm_&_residential/177v3.jpg"],
+    src: ["../assets/images/comm_&_residential/177v2.jpg", "../assets/images/comm_&_residential/177v3.jpg"],
   },
   {
     projectNumber: "134",
     slug: "P-134 (B+G+7+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/134.jpg","../assets/images/comm_&_residential/134v2.jpg"],
+    src: ["../assets/images/comm_&_residential/134.jpg", "../assets/images/comm_&_residential/134v2.jpg"],
   },
   {
     projectNumber: "118",
@@ -207,42 +207,42 @@ const images = [
   {
     projectNumber: "162",
     slug: "P-162 SRG ALT TOWER",
-    src: ["../assets/images/comm_&_residential/162.jpg","../assets/images/comm_&_residential/162v2.jpg"],
+    src: ["../assets/images/comm_&_residential/162.jpg", "../assets/images/comm_&_residential/162v2.jpg"],
   },
   {
     projectNumber: "172",
     slug: "P-172 PROPOSED (B+G+P+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/172.jpg","../assets/images/comm_&_residential/172v2.jpg"],
+    src: ["../assets/images/comm_&_residential/172.jpg", "../assets/images/comm_&_residential/172v2.jpg"],
   },
   {
     projectNumber: "173",
     slug: "P-173 PROPOSED (B+G+P+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/173.jpg","../assets/images/comm_&_residential/173v2.jpg"],
+    src: ["../assets/images/comm_&_residential/173.jpg", "../assets/images/comm_&_residential/173v2.jpg"],
   },
   {
     projectNumber: "176",
     slug: "P-176 PROPOSED (B+G+P+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/176v1.jpg","../assets/images/comm_&_residential/176v2.jpg"],
+    src: ["../assets/images/comm_&_residential/176v1.jpg", "../assets/images/comm_&_residential/176v2.jpg"],
   },
   {
     projectNumber: "188",
     slug: "P-188 PROPOSED (B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/188.jpg","../assets/images/comm_&_residential/188v2.jpg"],
+    src: ["../assets/images/comm_&_residential/188.jpg", "../assets/images/comm_&_residential/188v2.jpg"],
   },
   {
     projectNumber: "189",
     slug: "P-189 PROPOSED (B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src:[ "../assets/images/comm_&_residential/189v2.jpg", "../assets/images/comm_&_residential/189v3.jpg"],
+    src: ["../assets/images/comm_&_residential/189v2.jpg", "../assets/images/comm_&_residential/189v3.jpg"],
   },
   {
     projectNumber: "190",
     slug: "P-190 PROPOSED (B+G+13+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/190.jpg","../assets/images/comm_&_residential/190v2.jpg"],
+    src: ["../assets/images/comm_&_residential/190.jpg", "../assets/images/comm_&_residential/190v2.jpg"],
   },
   {
     projectNumber: "195",
     slug: "P-195 (G+1) SHOPPING MALL",
-    src: ["../assets/images/comm_&_residential/195v1.jpg","../assets/images/comm_&_residential/195.jpg"],
+    src: ["../assets/images/comm_&_residential/195v1.jpg", "../assets/images/comm_&_residential/195.jpg"],
   },
   {
     projectNumber: "197",
@@ -492,7 +492,7 @@ const galleryImages = images.flatMap((project) =>
   }
 
   /* ========================================================
-     3.3  PROJECT CARDS
+     3. project cards
      ======================================================== */
 
   function createCard(project, i) {

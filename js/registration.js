@@ -17,8 +17,8 @@
 
   // Where each registration type is delivered
   var TYPE_EMAILS = {
-    subcontractor: "info@faizanahmad.in",
-    supplier: "info@faizanahmad.in"
+    subcontractor: "habbai@alhabbai.ae",
+    supplier: "habbai@alhabbai.ae"
   };
 
   var TYPE_TITLES = {

@@ -272,83 +272,83 @@
                         <div class="form-card">
                             <h2 class="panel-title" id="enquiry-title">Send Us an Enquiry</h2>
 
-                            <form class="form" id="enquiryForm" data-form="enquiry" method="post" novalidate
-                                aria-labelledby="enquiry-title">
-                                <div class="form-grid">
+                                <form class="form" id="enquiryForm" data-form="enquiry" method="post" novalidate
+                                    aria-labelledby="enquiry-title">
+                                    <div class="form-grid">
 
-                                    <div class="field">
-                                        <label for="enq-name">Name <span class="req" aria-hidden="true">*</span></label>
-                                        <input type="text" id="enq-name" name="name" autocomplete="name" required
-                                            minlength="2" maxlength="80" data-label="Name"
-                                            aria-describedby="enq-name-error">
-                                        <p class="field-error" id="enq-name-error" aria-live="polite"></p>
+                                        <div class="field">
+                                            <label for="enq-name">Name <span class="req" aria-hidden="true">*</span></label>
+                                            <input type="text" id="enq-name" name="name" autocomplete="name" required
+                                                minlength="2" maxlength="80" data-label="Name"
+                                                aria-describedby="enq-name-error">
+                                            <p class="field-error" id="enq-name-error" aria-live="polite"></p>
+                                        </div>
+
+                                        <div class="field">
+                                            <label for="enq-email">Email <span class="req"
+                                                    aria-hidden="true">*</span></label>
+                                            <input type="email" id="enq-email" name="email" autocomplete="email"
+                                                inputmode="email" autocapitalize="off" spellcheck="false" required
+                                                maxlength="120" data-label="Email" data-validate="email"
+                                                aria-describedby="enq-email-error">
+                                            <p class="field-error" id="enq-email-error" aria-live="polite"></p>
+                                        </div>
+
+                                        <div class="field">
+                                            <label for="enq-phone">Phone</label>
+                                            <input type="tel" id="enq-phone" name="phone" autocomplete="tel" inputmode="tel"
+                                                maxlength="20" data-label="Phone" data-validate="phone"
+                                                aria-describedby="enq-phone-error">
+                                            <p class="field-error" id="enq-phone-error" aria-live="polite"></p>
+                                        </div>
+
+                                        <div class="field">
+                                            <label for="enq-subject">Subject <span class="req"
+                                                    aria-hidden="true">*</span></label>
+                                            <input type="text" id="enq-subject" name="subject" required minlength="3"
+                                                maxlength="120" data-label="Subject" aria-describedby="enq-subject-error">
+                                            <p class="field-error" id="enq-subject-error" aria-live="polite"></p>
+                                        </div>
+
+                                        <div class="field field--full">
+                                            <label for="enq-department">Department <span class="req"
+                                                    aria-hidden="true">*</span></label>
+                                            <select id="enq-department" name="department" required data-label="Department"
+                                                data-required-message="Please select a department."
+                                                aria-describedby="enq-department-error">
+                                                <option value="" selected disabled>Select a department</option>
+                                                <option value="hr">HR</option>
+                                                <option value="tender">Tender</option>
+                                                <option value="account">Account</option>
+                                                <option value="general">General</option>
+                                            </select>
+                                            <p class="field-error" id="enq-department-error" aria-live="polite"></p>
+                                        </div>
+
+                                        <div class="field field--full">
+                                            <label for="enq-message">Message <span class="req"
+                                                    aria-hidden="true">*</span></label>
+                                            <textarea id="enq-message" name="message" rows="6" required minlength="10"
+                                                maxlength="2000" data-label="Message"
+                                                aria-describedby="enq-message-error"></textarea>
+                                            <p class="field-error" id="enq-message-error" aria-live="polite"></p>
+                                        </div>
+
                                     </div>
 
-                                    <div class="field">
-                                        <label for="enq-email">Email <span class="req"
-                                                aria-hidden="true">*</span></label>
-                                        <input type="email" id="enq-email" name="email" autocomplete="email"
-                                            inputmode="email" autocapitalize="off" spellcheck="false" required
-                                            maxlength="120" data-label="Email" data-validate="email"
-                                            aria-describedby="enq-email-error">
-                                        <p class="field-error" id="enq-email-error" aria-live="polite"></p>
-                                    </div>
+                                    <button type="submit" class="btn" data-loading-text="Sending&hellip;">
+                                        <span class="btn__label">Submit Enquiry</span>
+                                        <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                            aria-hidden="true">
+                                            <line x1="5" y1="12" x2="19" y2="12" />
+                                            <polyline points="12 5 19 12 12 19" />
+                                        </svg>
+                                        <span class="btn__spinner" aria-hidden="true"></span>
+                                    </button>
 
-                                    <div class="field">
-                                        <label for="enq-phone">Phone</label>
-                                        <input type="tel" id="enq-phone" name="phone" autocomplete="tel" inputmode="tel"
-                                            maxlength="20" data-label="Phone" data-validate="phone"
-                                            aria-describedby="enq-phone-error">
-                                        <p class="field-error" id="enq-phone-error" aria-live="polite"></p>
-                                    </div>
-
-                                    <div class="field">
-                                        <label for="enq-subject">Subject <span class="req"
-                                                aria-hidden="true">*</span></label>
-                                        <input type="text" id="enq-subject" name="subject" required minlength="3"
-                                            maxlength="120" data-label="Subject" aria-describedby="enq-subject-error">
-                                        <p class="field-error" id="enq-subject-error" aria-live="polite"></p>
-                                    </div>
-
-                                    <div class="field field--full">
-                                        <label for="enq-department">Department <span class="req"
-                                                aria-hidden="true">*</span></label>
-                                        <select id="enq-department" name="department" required data-label="Department"
-                                            data-required-message="Please select a department."
-                                            aria-describedby="enq-department-error">
-                                            <option value="" selected disabled>Select a department</option>
-                                            <option value="hr">HR</option>
-                                            <option value="tender">Tender</option>
-                                            <option value="account">Account</option>
-                                            <option value="general">General</option>
-                                        </select>
-                                        <p class="field-error" id="enq-department-error" aria-live="polite"></p>
-                                    </div>
-
-                                    <div class="field field--full">
-                                        <label for="enq-message">Message <span class="req"
-                                                aria-hidden="true">*</span></label>
-                                        <textarea id="enq-message" name="message" rows="6" required minlength="10"
-                                            maxlength="2000" data-label="Message"
-                                            aria-describedby="enq-message-error"></textarea>
-                                        <p class="field-error" id="enq-message-error" aria-live="polite"></p>
-                                    </div>
-
-                                </div>
-
-                                <button type="submit" class="btn" data-loading-text="Sending&hellip;">
-                                    <span class="btn__label">Submit Enquiry</span>
-                                    <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                                        aria-hidden="true">
-                                        <line x1="5" y1="12" x2="19" y2="12" />
-                                        <polyline points="12 5 19 12 12 19" />
-                                    </svg>
-                                    <span class="btn__spinner" aria-hidden="true"></span>
-                                </button>
-
-                                <div class="form-status" data-status></div>
-                            </form>
+                                    <div class="form-status" data-status></div>
+                                </form>
                         </div>
                     </div>
 

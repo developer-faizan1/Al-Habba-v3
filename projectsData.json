@@ -28,11 +28,10 @@
       "Roof Level"
     ],
     "fullAddress": "Mövenpick Hotel Downtown, Business Bay, Dubai",
-    "plot": "345-411",
     "area": "Mövenpick Hotel Downtown",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.194116,
+    "longitude": 55.284061
   },
   {
     "id": 215,
@@ -40,7 +39,7 @@
     "slug": "P-215 PROPOSED MIXED USE DEVELOPMENT",
     "title": "Proposed Mixed Use Development",
     "image": "assets/images/running/215.jpg",
-    "images" : [
+    "images": [
       "assets/images/running/215u1.jpg"
     ],
     "projectValue": "AED 400,300,000",
@@ -60,7 +59,6 @@
       "6 Buildings"
     ],
     "fullAddress": "Studio City - Al Hebiah 2nd",
-    "plot": "6750299",
     "area": "Studio City - Al Hebiah 2nd",
     "state": "Dubai",
     "latitude": 25.036667,
@@ -100,11 +98,10 @@
       "19 Floors"
     ],
     "fullAddress": "Business Bay, Dubai",
-    "plot": "BB A03 – 041",
     "area": "Business Bay",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.18711039707511,
+    "longitude": 55.27161580995046
   },
   {
     "id": 140,
@@ -140,7 +137,6 @@
       "Roof Level"
     ],
     "fullAddress": "Canal Central Hotel, Business Bay, Dubai",
-    "plot": "346-556",
     "area": "Canal Central Hotel Business Bay Dubai",
     "state": "Dubai",
     "latitude": 25.180435,
@@ -175,11 +171,10 @@
       "Roof Level"
     ],
     "fullAddress": "Millennium Place, Marsa Marina - Dubai",
-    "plot": "3920454",
     "area": "Marsa Dubai - Marina",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.070880,
+    "longitude": 55.136630
   },
   {
     "id": 147,
@@ -211,7 +206,6 @@
       "2 Roof Levels"
     ],
     "fullAddress": "Royal Central Hotel and Resort , Palm Jumeirah, Dubai",
-    "plot": "PJCRC32G",
     "area": "Palm Jumeirah",
     "state": "Dubai",
     "latitude": null,
@@ -246,11 +240,10 @@
       "Health Club"
     ],
     "fullAddress": "Dunes Hotel Apartments Oud Metha, Dubai",
-    "plot": "319-319",
     "area": "Oud Metha",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.232737,
+    "longitude": 55.315311
   },
   {
     "id": 154,
@@ -284,11 +277,10 @@
       "Roof Level"
     ],
     "fullAddress": "Intercity Hotel, Al Jaddaf, Dubai",
-    "plot": "326-897",
     "area": "Al Jaddaf",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.226857,
+    "longitude": 55.338171
   },
   {
     "id": 167,
@@ -320,11 +312,10 @@
       "Health Club"
     ],
     "fullAddress": " Courtyard by Marriott World Trade Centre ,Jumeirah Garden City, Dubai",
-    "plot": "334-7329",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.228305,
+    "longitude": 55.283234
   },
   {
     "id": 137,
@@ -354,11 +345,10 @@
       "Roof Level"
     ],
     "fullAddress": "Royal Central Hotel and Resort, Palm Jumeirah, Dubai",
-    "plot": "PJCRC38F",
     "area": "Palm Jumeirah",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.126116548930657,
+    "longitude": 55.15335197563665
   },
   {
     "id": 153,
@@ -390,11 +380,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Jaddaf, Dubai",
-    "plot": "326-943",
     "area": "Al Jaddaf",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.226914,
+    "longitude": 55.340086
   },
   {
     "id": 146,
@@ -426,11 +415,10 @@
       "Health Club"
     ],
     "fullAddress": "The First Collection Business Bay, Dubai",
-    "plot": "346-0585",
     "area": "Business Bay",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.177860,
+    "longitude": 55.268146
   },
   {
     "id": 129,
@@ -458,12 +446,11 @@
       "32 Floors",
       "Health Club"
     ],
-    "fullAddress": " Dubai ,Marsa, Dubai, Dubai",
-    "plot": "392 - 426",
+    "fullAddress": "Marsa, Dubai, Dubai",
     "area": "Marsa, Dubai",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.069000,
+    "longitude": 55.128560
   },
   {
     "id": 82,
@@ -488,11 +475,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha 1st, Dubai",
-    "plot": "373-1306",
     "area": "Al Barsha 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.114610,
+    "longitude": 55.199379
   },
   {
     "id": 171,
@@ -521,11 +507,10 @@
       "Roof Level"
     ],
     "fullAddress": "Business Bay, Dubai",
-    "plot": "346-582",
     "area": "Business Bay",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.178224,
+    "longitude": 55.270731
   },
   {
     "id": 99,
@@ -553,11 +538,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Nahda 1st, Dubai",
-    "plot": "231-129",
     "area": "Al Nahda 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.296733,
+    "longitude": 55.362097
   },
   {
     "id": 162,
@@ -585,11 +569,10 @@
       "Roof Level"
     ],
     "fullAddress": "Business Bay, Dubai",
-    "plot": null,
     "area": "Business Bay",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.184738,
+    "longitude": 55.289808
   },
   {
     "id": 212,
@@ -620,7 +603,6 @@
       "Roof Level"
     ],
     "fullAddress": "Dubai Island, Dubai",
-    "plot": "1010614",
     "area": "Dubai Island",
     "state": "Dubai",
     "latitude": 25.302722,
@@ -659,7 +641,6 @@
       "Roof Level"
     ],
     "fullAddress": "Dubai Island, Dubai",
-    "plot": "1010447",
     "area": "Dubai Island",
     "state": "Dubai",
     "latitude": 25.286675,
@@ -691,7 +672,6 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha South 3rd, Dubai",
-    "plot": "6731113",
     "area": "Al Barsha South 3rd",
     "state": "Dubai",
     "latitude": 25.066333,
@@ -765,7 +745,6 @@
       "Roof Level"
     ],
     "fullAddress": "Dubai Island, Dubai",
-    "plot": "1010581",
     "area": "Dubai Island",
     "state": "Dubai",
     "latitude": 25.291291,
@@ -796,7 +775,6 @@
       "Roof Level"
     ],
     "fullAddress": "Jumairah Village Circle, Dubai",
-    "plot": "6816514",
     "area": "Jumairah Village Circle",
     "state": "Dubai",
     "latitude": 25.051111,
@@ -833,7 +811,6 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha South 3rd,Dubai",
-    "plot": "6731159",
     "area": "Al Barsha South 3rd",
     "state": "Dubai",
     "latitude": 25.064806,
@@ -865,11 +842,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha 2nd, Dubai",
-    "plot": "3760961",
     "area": "Al Barsha 2nd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.098658,
+    "longitude": 55.200961
   },
   {
     "id": 85,
@@ -900,11 +876,10 @@
       "Roof Level"
     ],
     "fullAddress": "Centurion Star Tower, Port Saeed, Dubai",
-    "plot": "129-692",
     "area": "Port Saeed",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.254176,
+    "longitude": 55.328507
   },
   {
     "id": 118,
@@ -929,11 +904,10 @@
       "Gym Floor"
     ],
     "fullAddress": "Al Karama, Dubai",
-    "plot": "318 -475",
     "area": "Al Karama",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.240384,
+    "longitude": 55.305825
   },
   {
     "id": 159,
@@ -961,11 +935,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": "334-7337",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.218249,
+    "longitude": 55.271783
   },
   {
     "id": 172,
@@ -993,7 +966,6 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": "334-7338",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
     "latitude": null,
@@ -1025,11 +997,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City",
-    "plot": "334-7287",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.224264,
+    "longitude": 55.279707
   },
   {
     "id": 188,
@@ -1057,11 +1028,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": "334-2738",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.225694,
+    "longitude": 55.278427
   },
   {
     "id": 177,
@@ -1089,11 +1059,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha South, Dubai",
-    "plot": "673-4086",
     "area": "Al Barsha South",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.064114,
+    "longitude": 55.246724
   },
   {
     "id": 189,
@@ -1121,11 +1090,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": "334-2672",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.224291,
+    "longitude": 55.277365
   },
   {
     "id": 190,
@@ -1153,11 +1121,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha South 3rd, Dubai",
-    "plot": "673-1104",
     "area": "Al Barsha South 3rd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.067447,
+    "longitude": 55.248441
   },
   {
     "id": 192,
@@ -1165,6 +1132,7 @@
     "slug": "P-192 (G+2P+12+R+U Roof) COMMERCIAL AND RESIDENTIAL BUILDING",
     "title": "Commercial & Residential Building",
     "image": "assets/images/comm_&_residential/192.jpg",
+    "images":["assets/images/comm_&_residential/192.jpg","assets/images/comm_&_residential/192v2.jpg"],
     "projectValue": "AED 35,100,000",
     "client": "Mr. Mohammad Ahmed Mohammad Abdul Rahman ",
     "consultant": "M/S. Style Engineering Consultant",
@@ -1181,7 +1149,6 @@
       "Roof Level"
     ],
     "fullAddress": "Al Mamzar, Dubai",
-    "plot": "1341547",
     "area": "Al Mamzar",
     "state": "Dubai",
     "latitude": 25.287167,
@@ -1213,11 +1180,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumairah Garden City, Dubai",
-    "plot": "3342621",
     "area": "Jumairah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.225106,
+    "longitude": 55.276043
   },
   {
     "id": 198,
@@ -1245,16 +1211,15 @@
       "Roof Level"
     ],
     "fullAddress": "Jumairah Garden City, Dubai",
-    "plot": "3342403",
     "area": "Jumairah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.224830,
+    "longitude": 55.275541
   },
   {
     "id": 95,
-    "projectNumber": "P-095",
-    "slug": "P-095 (2B+G+15) RESIDENTIAL COMMERCIAL BUILDING",
+    "projectNumber": "P-95",
+    "slug": "P-95 (2B+G+15) RESIDENTIAL COMMERCIAL BUILDING",
     "title": "Residential & Commercial Building",
     "image": "assets/images/comm_&_residential/95.jpg",
     "images": [
@@ -1277,16 +1242,15 @@
       "Roof Level with Health Club"
     ],
     "fullAddress": "Al Nahda 1st, Dubai",
-    "plot": "231-354",
     "area": "Al Nahda 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.284913,
+    "longitude": 55.360339
   },
   {
     "id": 77,
-    "projectNumber": "P-077",
-    "slug": "P-077 (B+G+UG+12) Commercial & Residential Building",
+    "projectNumber": "P-77",
+    "slug": "P-77 (B+G+UG+12) Commercial & Residential Building",
     "title": "Commercial & Residential Building ",
     "image": "assets/images/comm_&_residential/77.jpg",
     "images": [
@@ -1309,11 +1273,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Nahda 2nd, Dubai",
-    "plot": "241-197",
     "area": "Al Nahda 2nd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.292292,
+    "longitude": 55.371214
   },
   {
     "id": 117,
@@ -1342,11 +1305,10 @@
       "Roof Level"
     ],
     "fullAddress": "Oud Metha, Dubai",
-    "plot": "319 - 321",
     "area": "Oud Metha",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.231916,
+    "longitude": 55.314588
   },
   {
     "id": 132,
@@ -1374,11 +1336,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha South, Dubai",
-    "plot": "673 - 1134",
     "area": "Al Barsha South",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.065472,
+    "longitude": 55.244762
   },
   {
     "id": 133,
@@ -1406,11 +1367,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Raffa, Dubai",
-    "plot": "316-626",
     "area": "Al Raffa",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.255921,
+    "longitude": 55.291681
   },
   {
     "id": 134,
@@ -1438,11 +1398,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha South, Dubai",
-    "plot": "673-1138",
     "area": "Al Barsha South",
     "state": "Dubai",
     "latitude": 25.06638,
-    "longitude":55.242962
+    "longitude": 55.242962
   },
   {
     "id": 135,
@@ -1471,11 +1430,10 @@
       "2 Buildings"
     ],
     "fullAddress": "Al Nahda 1st, Dubai, UAE",
-    "plot": null,
     "area": "Al Nahda 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.295766,
+    "longitude": 55.365278
   },
   {
     "id": 155,
@@ -1503,11 +1461,10 @@
       "Roof Level"
     ],
     "fullAddress": "Palm Jumeirah, Dubai",
-    "plot": "PJTRH04A",
     "area": "Palm Jumeirah",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.108603347014252,
+    "longitude": 55.14355496017062
   },
   {
     "id": 157,
@@ -1537,7 +1494,6 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha 4th (JVC), Dubai",
-    "plot": "JVC14BHRA004",
     "area": "Al Barsha 4th (JVC)",
     "state": "Dubai",
     "latitude": null,
@@ -1565,11 +1521,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Jaddaf, Dubai",
-    "plot": "326-1060",
     "area": "Al Jaddaf",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.222768,
+    "longitude": 55.333522
   },
   {
     "id": 149,
@@ -1597,11 +1552,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Raffa, Dubai",
-    "plot": "316-593",
     "area": "Al Raffa",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.249688,
+    "longitude": 55.282040
   },
   {
     "id": 151,
@@ -1629,11 +1583,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha 3rd, Dubai",
-    "plot": "673-1318",
     "area": "Al Barsha 3rd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.066362,
+    "longitude": 55.236056
   },
   {
     "id": 163,
@@ -1659,11 +1612,10 @@
       "1 Floors"
     ],
     "fullAddress": "Al Barsha South, 3rd, Dubai",
-    "plot": "671-2986",
     "area": "Al Barsha South, 3rd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.079449,
+    "longitude": 55.214654
   },
   {
     "id": 164,
@@ -1686,11 +1638,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Barsha 3rd, Dubai",
-    "plot": "673-1140",
     "area": "Al Barsha 3rd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.066988,
+    "longitude": 55.241637
   },
   {
     "id": 176,
@@ -1718,11 +1669,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": "334-7323",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.228911629190563,
+    "longitude": 55.282536805849844
   },
   {
     "id": 165,
@@ -1745,11 +1695,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Souq Al Kabeer, Dubai",
-    "plot": "312-119",
     "area": "Al Souq Al Kabeer",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.261318,
+    "longitude": 55.290781
   },
   {
     "id": 166,
@@ -1776,11 +1725,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": "334-7341 & 334-7342",
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.218395,
+    "longitude": 55.274183
   },
   {
     "id": 152,
@@ -1807,8 +1755,8 @@
     "plot": "373-1316",
     "area": "Al Barsha 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.114731,
+    "longitude": 55.202679
   },
   {
     "id": 119,
@@ -1863,8 +1811,8 @@
     "area": "Mankhool",
     "city": "Dubai",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.252537,
+    "longitude": 55.295769
   },
   {
     "id": 109,
@@ -1890,11 +1838,10 @@
       "Health Club"
     ],
     "fullAddress": "Al Karama , Dubai",
-    "plot": "318 – 131",
     "area": "Al Karama",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.251131,
+    "longitude": 55.308545
   },
   {
     "id": 83,
@@ -1918,11 +1865,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Nahda 2nd, Dubai",
-    "plot": "241-337",
     "area": "Al Nahda 2nd",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.297859,
+    "longitude": 55.381567
   },
   {
     "id": 86,
@@ -1947,11 +1893,10 @@
       "Health Club"
     ],
     "fullAddress": "Al Barsha 1st, Dubai",
-    "plot": "373-373",
     "area": "Al Barsha 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.110107,
+    "longitude": 55.195816
   },
   {
     "id": 138,
@@ -1975,11 +1920,10 @@
       "Roof Level"
     ],
     "fullAddress": "Al Warqa 1st, Dubai",
-    "plot": null,
     "area": "Al Warqa 1st",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.193109,
+    "longitude": 55.398802
   },
   {
     "id": 170,
@@ -2007,11 +1951,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": null,
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.21846722925492,
+    "longitude": 55.27207673341331
   },
   {
     "id": 174,
@@ -2039,11 +1982,10 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": null,
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.22270311913122,
+    "longitude": 55.27546187870875
   },
   {
     "id": 175,
@@ -2071,10 +2013,9 @@
       "Roof Level"
     ],
     "fullAddress": "Jumeirah Garden City, Dubai",
-    "plot": null,
     "area": "Jumeirah Garden City",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.227434911080923,
+    "longitude": 55.281266984252525
   }
 ]

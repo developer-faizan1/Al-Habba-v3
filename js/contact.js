@@ -10,10 +10,10 @@
 
   // Department email addresses
   var DEPARTMENT_EMAILS = {
-    hr: "info@gmail.com",
+    hr: "info@faizanahmad.in",
     tender: "faizan8900ahmad@gmail.com",
     account: "ahmadfaizanweb@gmail.com",
-    general: "info@faizanahmadgmail.com"
+    general: "info@faizanahmad.in"
   };
 
   var form = document.getElementById("enquiryForm");

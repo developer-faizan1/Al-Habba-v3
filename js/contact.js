@@ -10,10 +10,10 @@
 
   // Department email addresses
   var DEPARTMENT_EMAILS = {
-    hr: "admin@alhabbai.ae ",
-    tender: "tender@alhabbai.ae",
-    account: "accounts@alhabbai.ae",
-    general: "habbai@alhabbai.ae"
+    hr: "info@gmail.com",
+    tender: "faizan8900ahmad@gmail.com",
+    account: "ahmadfaizanweb@gmail.com",
+    general: "info@faizanahmadgmail.com"
   };
 
   var form = document.getElementById("enquiryForm");

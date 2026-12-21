@@ -143,8 +143,8 @@
     "plot": "346-556",
     "area": "Canal Central Hotel Business Bay Dubai",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.180435,
+    "longitude": 55.266035
   },
   {
     "id": 142,
@@ -1441,8 +1441,8 @@
     "plot": "673-1138",
     "area": "Al Barsha South",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.06638,
+    "longitude":55.242962
   },
   {
     "id": 135,

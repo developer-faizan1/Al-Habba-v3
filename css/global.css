@@ -107,9 +107,11 @@ ul {
   width: 100%;
   height: 60vh;
   background-image:
-    radial-gradient(ellipse 55% 50% at 50% 58%,
+    radial-gradient(
+      ellipse 55% 50% at 50% 58%,
       rgba(0, 0, 0, 0.55),
-      transparent 80%),
+      transparent 80%
+    ),
     linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.58)),
     url("../assets/images/running/208v1.jpg");
   background-repeat: no-repeat;
@@ -249,16 +251,17 @@ ul {
   width: min(620px, 90vw);
   height: 260px;
   transform: translate(-50%, -50%);
-  background: radial-gradient(closest-side,
-      rgba(143, 217, 201, 0.28),
-      transparent 70%);
+  background: radial-gradient(
+    closest-side,
+    rgba(143, 217, 201, 0.28),
+    transparent 70%
+  );
   filter: blur(30px);
   z-index: -1;
   animation: gl-glow 6s ease-in-out infinite;
 }
 
 @keyframes gl-glow {
-
   0%,
   100% {
     opacity: 0.55;
@@ -335,10 +338,12 @@ ul {
 .gl-head--hero .gl-title em {
   display: inline-block;
   background-size: 220% auto;
-  background-image: linear-gradient(100deg,
-      #8fd9c9 10%,
-      var(--gl-gold-light) 50%,
-      #8fd9c9 90%);
+  background-image: linear-gradient(
+    100deg,
+    #8fd9c9 10%,
+    var(--gl-gold-light) 50%,
+    #8fd9c9 90%
+  );
   animation: gl-shimmer 5s linear 1.4s infinite;
 }
 
@@ -380,7 +385,6 @@ ul {
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .gl-head--hero::before,
   .gl-head--hero .gl-eyebrow,
   .gl-head--hero .gl-eyebrow::before,
@@ -552,7 +556,6 @@ ul {
 }
 
 @keyframes waWiggle {
-
   0%,
   70%,
   100% {
@@ -605,7 +608,6 @@ ul {
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .fab__btn,
   .fab__btn--top,
   .fab__btn[data-label]::after {
@@ -775,7 +777,7 @@ ul {
 
 /* DESCRIPTION */
 
-.email-picker__dialog>p {
+.email-picker__dialog > p {
   margin: 0 0 26px;
 
   color: var(--text-secondary, #6b7280);
@@ -957,7 +959,6 @@ ul {
 /* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
-
   .email-picker,
   .email-picker__dialog,
   .email-picker__option,
@@ -965,7 +966,6 @@ ul {
     transition: none;
   }
 }
-
 
 /* EMAIL BUTTON - FIXED LEFT SIDE */
 

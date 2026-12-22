@@ -475,6 +475,16 @@ function renderProjects() {
         projectsEmpty.hidden = filteredProjects.length !== 0;
     }
 
+    const emptyText = document.getElementById("projectsEmptyText");
+
+    if (emptyText) {
+        const term = projectSearch?.value.trim();
+
+        emptyText.textContent = term
+            ? `We couldn't find any project matching “${term}”. Check the project number or clear the filters.`
+            : "No projects match the selected filters. Try a different combination.";
+    }
+
     projectsList.style.display =
         filteredProjects.length ? "" : "none";
 

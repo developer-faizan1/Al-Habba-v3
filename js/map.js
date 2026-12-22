@@ -496,10 +496,6 @@ function openDetails(project) {
     "Project details";
 
 
-  $("detailsValue").textContent =
-    project.projectValue || "—";
-
-
   $("detailsLocation").textContent =
     project.projectLocation ||
     project.area ||
@@ -523,7 +519,7 @@ function openDetails(project) {
 
 
   $("detailsPlot").textContent =
-    project.plot || "—";
+    project.plot || project.plotNumber || "—";
 
 
   $("detailsAddress").textContent =

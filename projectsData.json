@@ -41,7 +41,10 @@
     "image": "assets/images/running/215.jpg",
     "images": [
       "assets/images/running/215.jpg",
-      "assets/images/running/215u1.jpg"
+      "assets/images/running/215u1.jpg",
+      "assets/images/running/215ucv1.jpg",
+      "assets/images/running/215ucv2.jpg",
+      "assets/images/running/215ucv3.jpg"
     ],
     "client": "M/S. Srg Holding Limited",
     "consultant": "M/S. Loci Architecture & Design",
@@ -70,10 +73,7 @@
     "projectNumber": "P-096",
     "slug": "P-096 (3B+G+19) STOREY HOTEL TOWER",
     "title": "Pullman Hotel",
-    "image": [
-      "assets/images/hotels/96.jpg",
-      "assets/images/hotels/96v2.jpg"
-    ],
+    "image": "assets/images/hotels/96.jpg",
     "images": [
       "assets/images/hotels/96.jpg",
       "assets/images/hotels/96v2.jpg",
@@ -109,10 +109,7 @@
     "projectNumber": "P-140",
     "slug": "P-140 (2B+G+19) HOTEL BUILDING",
     "title": "Canal Central Hotel",
-    "image": [
-      "assets/images/hotels/140v2.jpg",
-      "assets/images/hotels/140v1.jpg"
-    ],
+    "image": "assets/images/hotels/140v2.jpg",
     "images": [
       "assets/images/hotels/140v2.jpg",
       "assets/images/hotels/140v1.jpg",
@@ -181,7 +178,7 @@
     "id": 147,
     "projectNumber": "P-147",
     "slug": "P-147 (B+G+8+R+U+R) HOTEL BUILDING",
-    "title": "Royal Central Hotel & Resort",
+    "title": "Canal Central Hotel",
     "image": "assets/images/hotels/147.jpg",
     "images": [
       "assets/images/hotels/147.jpg",
@@ -205,12 +202,12 @@
       "8 Floors",
       "2 Roof Levels"
     ],
-    "fullAddress": "Royal Central Hotel and Resort , Palm Jumeirah, Dubai",
+    "fullAddress": "Canal Central Hotel , Palm Jumeirah, Dubai",
     "plot": "PJCRC32G",
     "area": "Palm Jumeirah",
     "state": "Dubai",
-    "latitude": null,
-    "longitude": null
+    "latitude": 25.139333340551556, 
+    "longitude": 55.14159810178418
   },
   {
     "id": 102,
@@ -251,10 +248,7 @@
     "projectNumber": "P-154",
     "slug": "P-154 (3B+G+6) STORIES HOTEL BUILDING",
     "title": "Intercity Hotel",
-    "image": [
-      "assets/images/hotels/154v1.jpg",
-      "assets/images/hotels/154v2.jpg"
-    ],
+    "image": "assets/images/hotels/154v1.jpg",
     "images": [
       "assets/images/hotels/154v1.jpg",
       "assets/images/hotels/154v2.jpg",
@@ -463,7 +457,8 @@
     "projectNumber": "P-082",
     "slug": "P-082 (2B+G+14+FLOORS)",
     "title": "Hotel Tower",
-    "image": "assets/images/comm_&_residential/82.jpg",
+    "image": "assets/images/comm_&_residential/82v1.jpg",
+    "images":["assets/images/comm_&_residential/82v1.jpg","assets/images/comm_&_residential/82v2.jpg"],
     "client": "M/R. Mohd Jaber Abdulla Mohd Al Harbi",
     "consultant": "M/s. ARENCO Engineering Consultant",
     "projectLocation": "Al Barsha 1st",
@@ -483,8 +478,8 @@
     "plot": "373-1306",
     "area": "Al Barsha 1st",
     "state": "Dubai",
-    "latitude": 25.114610,
-    "longitude": 55.199379
+    "latitude": 25.1146833857816, 
+    "longitude": 55.199273600378305
   },
   {
     "id": 171,
@@ -620,9 +615,7 @@
     "projectNumber": "P-211",
     "slug": "P-211 (G+2P+14F+R) RESIDENTIAL BUILDING",
     "title": "Residential Building",
-    "image": [
-      "assets/images/running/211v2.jpg"
-    ],
+    "image": "assets/images/running/211v2.jpg",
     "images": [
       "assets/images/running/211v2.jpg",
       "assets/images/running/211v1.jpg",
@@ -724,9 +717,7 @@
     "projectNumber": "P-208",
     "slug": "P-208 (UG+GF+2P+8 Floors) RESIDENTIAL BUILDING",
     "title": "Residential Building",
-    "image": [
-      "assets/images/running/208v1.jpg"
-    ],
+    "image": "assets/images/running/208v1.jpg",
     "images": [
       "assets/images/running/208v1.jpg",
       "assets/images/running/208v2.jpg",
@@ -792,10 +783,7 @@
     "projectNumber": "P-204",
     "slug": "P-204 (G+7+R) RESIDENTIAL BUILDING",
     "title": "Residential Building",
-    "image": [
-      "assets/images/comm_&_residential/204v1.jpg",
-      "assets/images/comm_&_residential/204v2.jpg"
-    ],
+    "image": "assets/images/comm_&_residential/204v1.jpg",
     "images": [
       "assets/images/comm_&_residential/204v1.jpg",
       "assets/images/comm_&_residential/204v2.jpg"
@@ -1644,7 +1632,8 @@
     "projectNumber": "P-164",
     "slug": "P-164 PROPOSED (G+4F+R)",
     "title": "Residential Building",
-    "image": "assets/images/comm_&_residential/164.jpg",
+    "image": "assets/images/comm_&_residential/164v2.jpg",
+    "images":["assets/images/comm_&_residential/164v2.jpg","assets/images/comm_&_residential/164.jpg"],
     "client": "Mr. Saleh Mohd Ramadan Al Rafi",
     "consultant": "M/s. Dubai Consultant",
     "projectLocation": "Al Barsha 3rd",
@@ -1702,6 +1691,7 @@
     "slug": "P-165 PROPOSED (G+M+7F+Gym)",
     "title": "Commercial & Residential Building",
     "image": "assets/images/comm_&_residential/165.jpg",
+    "images":["assets/images/comm_&_residential/165.jpg","assets/images/comm_&_residential/165v2.jpg"],
     "client": "Mr. HUSSAIN ALI FARDAN AL FARDAN",
     "consultant": "M/s. CHAWLA Architectural & Consulting Engineers",
     "projectLocation": "Al Souq Al Kabeer",
@@ -1838,7 +1828,8 @@
     "projectNumber": "P-109",
     "slug": "P-109 (3B+G+4+Gym) COMMERCIAL RESIDENTIAL BUILDING",
     "title": "Commercial & Residential Building",
-    "image": "assets/images/comm_&_residential/109.jpg",
+    "image": "assets/images/comm_&_residential/109v1.jpg",
+    "images":["assets/images/comm_&_residential/109v1.jpg","assets/images/comm_&_residential/109v2.jpg","assets/images/comm_&_residential/109.jpg"],
     "client": "M/s DIRE (Dubai International Real Estate)",
     "consultant": "M/s Design Center Consultant",
     "projectLocation": "Al Karama",
@@ -1867,7 +1858,8 @@
     "projectNumber": "P-083",
     "slug": "P-083 (B+G+12) Residential Building",
     "title": "Residential Building",
-    "image": "assets/images/comm_&_residential/83.jpg",
+    "image": "assets/images/comm_&_residential/83v1.jpg",
+    "images":["assets/images/comm_&_residential/83.jpg","assets/images/comm_&_residential/83v1.jpg","assets/images/comm_&_residential/83v2.jpg"],
     "client": "Mr. Abdul La Bin HumeiDan",
     "consultant": "M/s. Al Ajmi Engineering Consultant",
     "projectLocation": "Al Nahda 2nd",

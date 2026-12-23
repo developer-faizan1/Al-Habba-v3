@@ -110,20 +110,6 @@ function hasCoords(project) {
 
 
 /* ============================================================
-   PROJECT LOCATIONS
-   One project can have one or many points.
-============================================================ */
-
-function getLocations(project) {
-  const list = Array.isArray(project?.locations)
-    ? project.locations
-    : [project];
-
-  return list.filter(hasCoords);
-}
-
-
-/* ============================================================
    PROJECT IMAGE
 ============================================================ */
 
@@ -144,14 +130,14 @@ function safeImage(project) {
    GOOGLE MAPS URL
 ============================================================ */
 
-function mapsUrl(project, point = getLocations(project)[0]) {
-  if (point) {
+function mapsUrl(project) {
+  if (hasCoords(project)) {
     return (
       "https://www.google.com/maps/search/" +
       "?api=1&query=" +
-      point.latitude +
+      project.latitude +
       "," +
-      point.longitude
+      project.longitude
     );
   }
 
@@ -241,7 +227,7 @@ function markerIcon(project) {
    POPUP
 ============================================================ */
 
-function popupHtml(project, point) {
+function popupHtml(project) {
   return `
     <div class="popup">
 
@@ -255,7 +241,6 @@ function popupHtml(project, point) {
 
         <div class="popup-number">
           ${esc(project.projectNumber)}
-          ${point.plot ? "· Plot " + esc(point.plot) : ""}
         </div>
 
         <div class="popup-title">
@@ -282,7 +267,7 @@ function popupHtml(project, point) {
           </button>
 
           <a
-            href="${mapsUrl(project, point)}"
+            href="${mapsUrl(project)}"
             target="_blank"
             rel="noopener"
           >
@@ -305,22 +290,22 @@ function popupHtml(project, point) {
 function createMarkers() {
 
   // Remove existing markers
-  state.markers.forEach((markers) => {
-    markers.forEach((marker) => marker.remove());
+  state.markers.forEach((marker) => {
+    marker.remove();
   });
 
   state.markers.clear();
 
 
-  // One marker for every location of every project
-  state.projects.forEach((project) => {
-
-    const markers = getLocations(project).map((point) => {
+  // Only projects with valid coordinates
+  state.projects
+    .filter(hasCoords)
+    .forEach((project) => {
 
       const marker = L.marker(
         [
-          Number(point.latitude),
-          Number(point.longitude)
+          Number(project.latitude),
+          Number(project.longitude)
         ],
         {
           icon: markerIcon(project),
@@ -334,7 +319,7 @@ function createMarkers() {
 
 
       marker.bindPopup(
-        popupHtml(project, point),
+        popupHtml(project),
         {
           maxWidth: 290,
           closeButton: true
@@ -347,15 +332,11 @@ function createMarkers() {
       });
 
 
-      return marker;
+      state.markers.set(
+        String(project.id),
+        marker
+      );
     });
-
-
-    state.markers.set(
-      String(project.id),
-      markers
-    );
-  });
 }
 
 
@@ -365,36 +346,35 @@ function createMarkers() {
 
 function focusProject(project) {
 
-  const markers =
-    state.markers.get(String(project.id)) || [];
-
-  if (!markers.length) {
+  if (!hasCoords(project)) {
     showToast("Exact coordinates are not available.");
+    return;
+  }
+
+  const marker = state.markers.get(
+    String(project.id)
+  );
+
+  if (!marker) {
     return;
   }
 
   map.invalidateSize(true);
 
-  if (markers.length === 1) {
-
-    map.flyTo(markers[0].getLatLng(), 15, { duration: 1.1 });
-
-    setTimeout(() => {
-      markers[0].openPopup();
-    }, 700);
-
-    return;
-  }
-
-  // Several locations: zoom so that all of them are visible
-  map.flyToBounds(
-    L.latLngBounds(markers.map((marker) => marker.getLatLng())),
+  map.flyTo(
+    [
+      Number(project.latitude),
+      Number(project.longitude)
+    ],
+    15,
     {
-      padding: [80, 80],
-      maxZoom: 17,
       duration: 1.1
     }
   );
+
+  setTimeout(() => {
+    marker.openPopup();
+  }, 700);
 }
 
 
@@ -406,9 +386,9 @@ function focusProject(project) {
 function fitAll() {
 
   // Projects with null coordinates are automatically ignored
-  const points = state.projects.flatMap(getLocations);
+  const projects = state.projects.filter(hasCoords);
 
-  if (!points.length) {
+  if (!projects.length) {
     showToast(
       "No projects with coordinates found."
     );
@@ -423,14 +403,14 @@ function fitAll() {
      ONE PROJECT
   ---------------------------------------------------------- */
 
-  if (points.length === 1) {
+  if (projects.length === 1) {
 
-    const point = points[0];
+    const project = projects[0];
 
     map.setView(
       [
-        Number(point.latitude),
-        Number(point.longitude)
+        Number(project.latitude),
+        Number(project.longitude)
       ],
       14,
       {
@@ -447,9 +427,9 @@ function fitAll() {
   ---------------------------------------------------------- */
 
   const bounds = L.latLngBounds(
-    points.map((point) => [
-      Number(point.latitude),
-      Number(point.longitude)
+    projects.map((project) => [
+      Number(project.latitude),
+      Number(project.longitude)
     ])
   );
 
@@ -772,7 +752,7 @@ $("focusMapBtn")?.addEventListener(
 
     if (
       state.activeProject &&
-      getLocations(state.activeProject).length
+      hasCoords(state.activeProject)
     ) {
 
       closeDetails();

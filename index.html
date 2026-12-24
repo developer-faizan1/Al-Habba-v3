@@ -14,52 +14,61 @@
   <!-- =========================================
        SEO META TAGS
   ========================================== -->
-  <title>AL Habbai Contracting LLC | Construction Company in Dubai, UAE</title>
+  <title>AL Habbai Contracting LLC | Construction & MEP Company in Dubai</title>
 
   <meta name="description"
-    content="Al Habbai is a progressively private owned company was established in Dubai in 1993 by Al Habbai Family and represented by CEO M r. Ali Al Habbai" />
+    content="Established in Dubai in 1993, AL Habbai Contracting LLC provides construction, MEP and engineering solutions for projects across the UAE." />
 
   <meta name="robots" content="index, follow, max-image-preview:large" />
 
   <link rel="canonical" href="https://alhabbaicontracting.com/" />
 
   <!-- =========================================
-       OPEN GRAPH (FACEBOOK, WHATSAPP, LINKEDIN)
+       OPEN GRAPH
   ========================================== -->
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale" content="en_AE" />
   <meta property="og:site_name" content="AL Habbai Contracting LLC" />
 
-  <meta property="og:title" content="AL Habbai Contracting LLC | Construction Company in Dubai, UAE" />
+  <meta property="og:title" content="AL Habbai Contracting LLC | Construction & MEP Company in Dubai" />
 
   <meta property="og:description"
-    content="Established in 1993, AL Habbai Contracting delivers construction, MEP and engineering solutions across the UAE." />
+    content="Established in 1993, AL Habbai Contracting delivers construction, MEP and engineering solutions across Dubai and the UAE." />
 
   <meta property="og:url" content="https://alhabbaicontracting.com/" />
 
   <meta property="og:image" content="https://alhabbaicontracting.com/assets/images/og-image.jpg" />
 
+  <meta property="og:image:alt" content="AL Habbai Contracting LLC construction and engineering company" />
+
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
 
   <!-- =========================================
        TWITTER / X
   ========================================== -->
   <meta name="twitter:card" content="summary_large_image" />
 
-  <meta name="twitter:title" content="AL Habbai Contracting LLC | Dubai, UAE" />
+  <meta name="twitter:title" content="AL Habbai Contracting LLC | Construction & MEP Company in Dubai" />
 
   <meta name="twitter:description" content="Construction, MEP and engineering solutions across the UAE since 1993." />
 
   <meta name="twitter:image" content="https://alhabbaicontracting.com/assets/images/og-image.jpg" />
 
+  <meta name="twitter:image:alt" content="AL Habbai Contracting LLC" />
+
   <!-- =========================================
        FAVICON
   ========================================== -->
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
   <link rel="shortcut icon" href="/favicon.ico" />
+
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
   <link rel="manifest" href="/site.webmanifest" />
 
   <!-- =========================================
@@ -71,34 +80,51 @@
        CSS FILES
   ========================================== -->
 
-  <!-- Global Styles -->
   <link rel="stylesheet" href="./css/global.css" />
-  <!-- Reusable Components -->
   <link rel="stylesheet" href="./css/components.css" />
-  <!-- Main Styles -->
   <link rel="stylesheet" href="./css/style.css" />
-  <!-- Homepage Styles -->
   <link rel="stylesheet" href="./css/home.css" />
-  <!-- AOS Animation Library -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- AOS Animation Library (Pinned Version) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
   <!-- =========================================
-       STRUCTURED DATA (ORGANIZATION)
+       STRUCTURED DATA
+       ORGANIZATION + WEBSITE
   ========================================== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "AL Habbai Contracting LLC",
-    "url": "https://alhabbaicontracting.com/",
-    "logo": "https://alhabbaicontracting.com/assets/images/logo.png",
-    "foundingDate": "1993",
-    "telephone": "+97142628388",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Dubai",
-      "addressCountry": "AE"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://alhabbaicontracting.com/#organization",
+        "name": "AL Habbai Contracting LLC",
+        "url": "https://alhabbaicontracting.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://alhabbaicontracting.com/assets/images/logo.png"
+        },
+        "description": "AL Habbai Contracting LLC provides construction, MEP and engineering solutions in Dubai and across the UAE.",
+        "foundingDate": "1993",
+        "telephone": "+97142628388",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dubai",
+          "addressCountry": "AE"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://alhabbaicontracting.com/#website",
+        "url": "https://alhabbaicontracting.com/",
+        "name": "AL Habbai Contracting LLC",
+        "publisher": {
+          "@id": "https://alhabbaicontracting.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
   </script>
 
@@ -106,17 +132,15 @@
        JAVASCRIPT FILES
   ========================================== -->
 
-  <!-- AOS Animation Library -->
-  <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
 
-  <!-- Main JavaScript -->
   <script src="./js/main.js" defer></script>
-
-  <!-- Homepage JavaScript -->
   <script src="./js/home.js" defer></script>
 
+  <!-- =========================================
+       HERO VIDEO STYLES
+  ========================================== -->
   <style>
-    /* FULL-SCREEN HERO */
     .hero-video {
       position: relative;
       width: 100%;
@@ -128,7 +152,6 @@
       background: #18201f;
     }
 
-    /* VIMEO VIDEO */
     .hero-iframe {
       position: absolute;
       top: 50%;
@@ -145,6 +168,7 @@
   </style>
 </head>
 
+
 <body>
   <!-- Nav -->
   <header>
@@ -155,13 +179,12 @@
         title="Al Habbai Promo" allow="autoplay; fullscreen; picture-in-picture"
         referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
-
     <!-- Navigation -->
     <div class="nav__menu__wrapper" id="navbar">
       <div class="container">
-        <nav>
-          <a href="index.html" class="logo">
-            <img src="./assets/images/alhabbai-white-logo.png" alt="Logo" />
+        <nav aria-label="Main navigation">
+          <a href="./index.html" class="logo" aria-label="AL Habbai Contracting homepage">
+            <img src="./assets/images/alhabbai-white-logo.png" alt="AL Habbai Contracting LLC" decoding="async" />
           </a>
 
           <div class="nav-links" id="navLinks">
@@ -175,9 +198,9 @@
 
             <ul>
               <li><a href="index.html">HOME</a></li>
-                <li><a href="./about.html">About US</a></li>
-                <li><a href="./projects.html">Projects</a></li>
-                <li><a href="./gallery.html">Gallery</a></li>
+              <li><a href="./about.html">About US</a></li>
+              <li><a href="./projects.html">Projects</a></li>
+              <li><a href="./gallery.html">Gallery</a></li>
               <li><a href="./awardsNews.html">Awards & News</a></li>
               <li><a href="./principals.html">Principals</a></li>
               <li class="has-submenu">
@@ -266,7 +289,8 @@
             <span class="ah-about__blob"></span>
 
             <div class="ah-about__img">
-              <img src="./assets/images/about.webp" alt="About Al Habbai" />
+              <img src="./assets/images/about.webp" alt="AL Habbai Contracting LLC company overview" loading="lazy"
+                decoding="async" />
             </div>
 
             <svg class="ah-about__ring" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">

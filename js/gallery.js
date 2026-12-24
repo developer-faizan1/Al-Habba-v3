@@ -8,356 +8,332 @@ const images = [
   {
     projectNumber: "215",
     slug: "P-215 PROPOSED MIXED USE DEVELOPMENT",
-    src: "../assets/images/running/215.jpg",
+    src: "../assets/images/running/under-construction-215-v1.jpg",
   },
   {
     projectNumber: "214",
     slug: "P-214 PROPOSED MIXED USE DEVELOPMENT",
-    src: "../assets/images/running/214.jpg",
+    src: "../assets/images/running/under-construction-214-v1.jpg",
   },
   {
     projectNumber: "212",
     slug: "P-212 (G+2P+7F+R) Hotel Building",
-    src: "../assets/images/running/212.jpg",
+    src: "../assets/images/running/under-construction-212-v1.jpg",
   },
   {
     projectNumber: "211",
     slug: "P-211 (G+2P+14F+R) RESIDENTIAL BUILDING",
-    src: [
-      "../assets/images/running/211v1.jpg",
-      "../assets/images/running/211v2.jpg",
-    ],
+    src:"../assets/images/running/under-construction-211-v1.jpg",
   },
   {
     projectNumber: "205",
     slug: "P-205 SRG JVC (G+3P+16 +R)",
-    src: "../assets/images/running/205.jpg",
+    src: "../assets/images/running/under-construction-205-v1.jpg",
   },
   {
     projectNumber: "209",
     slug: "p-209 Al Habbai Headquarters",
-    src: [
-      "../assets/images/running/209v1.jpg",
-      "../assets/images/running/209v2.jpg",
-    ],
+    src:"../assets/images/running/under-construction-209-v1.jpg",
   },
   {
     projectNumber: "208",
     slug: "P-208 (UG+GF+2P+8 Floors) RESIDENTIAL BUILDING",
-    src: [
-      "../assets/images/running/208v1.jpg",
-      "../assets/images/running/208v2.jpg",
-    ],
+    src: "../assets/images/running/under-construction-208-v1.jpg",
   },
 
   {
     projectNumber: "210",
     slug: "P-210 (1B+G+1P+9F+R) Residential & Commercial Building",
-    src: "../assets/images/running/210.jpg",
+    src: "../assets/images/running/under-construction-210-v1.jpg",
   },
   {
     projectNumber: "204",
     slug: "P-204 (G+7+R) RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/204v1.jpg",
+    src: "../assets/images/projects/commercial-and-residential-204-v1.jpg"
   },
 
   {
     projectNumber: "140",
     slug: "P-140 (2B+G+19) HOTEL BUILDING",
-    src: [
-      "../assets/images/hotels/140v1.jpg",
-      "../assets/images/hotels/140v2.jpg",
-    ],
+    src: "../assets/images/projects/hotel-140-v2.jpg"
   },
   {
     projectNumber: "96",
     slug: "P-096 (3B+G+19) STOREY HOTEL TOWER",
-    src: ["../assets/images/hotels/96.jpg", "../assets/images/hotels/96v2.jpg"],
+    src: "../assets/images/projects/hotel-96-v1.jpg"
   },
   {
     projectNumber: "102",
     slug: "P-102 (2B+G+11) PENTHEHOUSE HOTEL TOWER",
-    src: "../assets/images/hotels/102.jpg",
+    src: "../assets/images/projects/hotel-102-v1.jpg"
   },
   {
     projectNumber: "137",
     slug: "P-137 (B+G+9F) HOTEL BUILDING",
-    src: "../assets/images/hotels/137.jpg",
+    src: "../assets/images/projects/hotel-137-v1.jpg"
   },
   {
     projectNumber: "136",
     slug: "P-136 (2B+G+3P+16+R) HOTEL BUILDING",
-    src: "../assets/images/hotels/136.jpg",
+    src: "../assets/images/projects/hotel-136-v1.jpg"
   },
   {
     projectNumber: "142",
     slug: "P-142-PROPOSED (B+G+22 Floors + R) HOTEL BUILDING",
-    src: "../assets/images/hotels/142.jpg",
+    src: "../assets/images/projects/hotel-142-v1.jpg"
   },
   {
     projectNumber: "146",
     slug: "P-146 (B+G+1P+16+R) HOTEL TOWER",
-    src: "../assets/images/hotels/146.jpg",
+    src: "../assets/images/projects/hotel-146-v1.jpg"
   },
   {
     projectNumber: "147",
     slug: "P-147 (B+G+8+R+U+R) HOTEL BUILDING",
-    src: "../assets/images/hotels/147.jpg",
+    src:"../assets/images/projects/hotel-147-v1.jpg"
   },
   {
     projectNumber: "153",
     slug: "P-153 (2B+G+5 Stories) INK HOTEL",
-    src: "../assets/images/hotels/153.jpg",
+    src: "../assets/images/projects/hotel-153-v1.jpg"
   },
   {
     projectNumber: "154",
     slug: "P-154 (3B+G+6) STORIES HOTEL BUILDING",
-    src: [
-      "../assets/images/hotels/154v1.jpg",
-      "../assets/images/hotels/154v2.jpg",
-    ],
+    src:"../assets/images/projects/hotel-154-v1.jpg"
   },
   {
     projectNumber: "167",
     slug: "P-167 PROPOSED (2B+G+P+8+R) HOTEL BUILDING",
-    src: "../assets/images/hotels/167.jpg",
+    src:"../assets/images/projects/hotel-167-v1.jpg"
   },
   {
     projectNumber: "171",
     slug: "P-171 PROPOSED (B+G+17+R) HOTEL BUILDING",
-    src: [
-      "../assets/images/hotels/171v1.jpg",
-      "../assets/images/hotels/171v2.jpg",
-    ],
+    src: "../assets/images/projects/hotel-171-v1.jpg"
   },
   {
     projectNumber: "129",
     slug: "P-129 (B+G+32) HOTEL-BUILDING",
-    src: [
-      "../assets/images/comm_&_residential/129.jpg",
-      "../assets/images/comm_&_residential/129v2.jpg",
-    ],
+    src: "../assets/images/projects/hotel-129-v1.jpg"
   },
   {
     projectNumber: "85",
     slug: "P-085 (2B+G+M+12+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/85.jpg",
+    src: "../assets/images/projects/hotel-85-v1.jpg"
   },
   {
     projectNumber: "95",
     slug: "P-95 (2B+G+15) RESIDENTIAL COMMERCIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/95.jpg", "../assets/images/comm_&_residential/95v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-95-v1.jpg",
   },
   {
     projectNumber: "99",
     slug: "P-099 (2B+G+30) RESIDENTIAL COMMERCIAL BUILDING",
-    src: "../assets/images/comm_&_residential/99.jpg",
+    src: "../assets/images/projects/commercial-and-residential-99-v1.jpg",
   },
   {
     projectNumber: "152",
     slug: "P-152 (3B+G+13) COMMERCIAL-RESIDENTIAL-BUILDING",
-    src: "assets/images/comm_&_residential/152.jpg",
+    src: "../assets/images/projects/commercial-and-residential-152-v1.jpg",
   },
   {
     projectNumber: "117",
     slug: "P-117 (2B+G+11+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/117v1.jpg", "../assets/images/comm_&_residential/117v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-117-v1.jpg",
   },
 
   {
     projectNumber: "132",
     slug: "P-132 (B+G+7F+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/132.jpg", "../assets/images/comm_&_residential/132v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-132-v1.jpg",
   },
   {
     projectNumber: "77",
     slug: "P-77 (B+G+UG+12) Commercial & Residential Building",
-    src: ["../assets/images/comm_&_residential/77.jpg", "../assets/images/comm_&_residential/77v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-77-v1.jpg",
   },
   {
     projectNumber: "133",
     slug: "P-133 (B+G+7+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/133.jpg", "../assets/images/comm_&_residential/133v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-133-v1.jpg",
   },
   {
     projectNumber: "177",
     slug: "P-177 PROPOSED (B+G+13+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/177v2.jpg", "../assets/images/comm_&_residential/177v3.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-177-v1.jpg",
   },
   {
     projectNumber: "134",
     slug: "P-134 (B+G+7+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/134.jpg", "../assets/images/comm_&_residential/134v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-134-v1.jpeg",
   },
   {
     projectNumber: "118",
     slug: "P-118 (B+G+M+3) RESIDENTIAL COMMERCIAL BUILDING",
-    src: "../assets/images/comm_&_residential/118.jpg",
+    src: "../assets/images/projects/commercial-and-residential-118-v1.jpg",
   },
   {
     projectNumber: "135",
     slug: "P-135 (B+G+12+R) COMMERCIAL RESIDENTIAL BUILDING (2 BLDGS)",
-    src: ["../assets/images/comm_&_residential/135.jpg", "../assets/images/comm_&_residential/135v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-135-v1.jpg",
   },
   {
     projectNumber: "159",
     slug: "P-159 PROPOSED (B+G+8+R) COMMERCIAL AND RESIDENTIAL",
-    src: ["../assets/images/comm_&_residential/159.jpg", "../assets/images/comm_&_residential/159v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-159-v1.jpg",
   },
   {
     projectNumber: "162",
     slug: "P-162 SRG ALT TOWER",
-    src: ["../assets/images/comm_&_residential/162.jpg", "../assets/images/comm_&_residential/162v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-162-v1.jpg",
   },
   {
     projectNumber: "172",
     slug: "P-172 PROPOSED (B+G+P+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/172.jpg", "../assets/images/comm_&_residential/172v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-172-v1.jpg",
   },
   {
     projectNumber: "173",
     slug: "P-173 PROPOSED (B+G+P+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/173.jpg", "../assets/images/comm_&_residential/173v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-173-v1.jpg",
   },
   {
     projectNumber: "176",
     slug: "P-176 PROPOSED (B+G+P+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/176v1.jpg", "../assets/images/comm_&_residential/176v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-176-v1.jpg",
   },
   {
     projectNumber: "188",
     slug: "P-188 PROPOSED (B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/188.jpg", "../assets/images/comm_&_residential/188v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-188-v1.jpg",
   },
   {
     projectNumber: "189",
     slug: "P-189 PROPOSED (B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/189v2.jpg", "../assets/images/comm_&_residential/189v3.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-189-v1.jpg",
   },
   {
     projectNumber: "190",
     slug: "P-190 PROPOSED (B+G+13+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: ["../assets/images/comm_&_residential/190.jpg", "../assets/images/comm_&_residential/190v2.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-190-v1.jpg",
   },
   {
     projectNumber: "195",
     slug: "P-195 (G+1) SHOPPING MALL",
-    src: ["../assets/images/comm_&_residential/195v1.jpg", "../assets/images/comm_&_residential/195.jpg"],
+    src: "../assets/images/projects/commercial-and-residential-195-v1.jpg",
   },
   {
     projectNumber: "197",
     slug: "P-197 PROPOSED (B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/197.jpg",
+    src: "../assets/images/projects/commercial-and-residential-197-v1.jpg",
   },
   {
     projectNumber: "82",
     slug: "P-082 (2B+G+14+FLOORS)",
-    src: "../assets/images/comm_&_residential/82.jpg",
+    src: "../assets/images/projects/hotel-82-v1.jpg",
   },
   {
     projectNumber: "109",
     slug: "P-109 (3B+G+4+Gym) COMMERCIAL RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/109.jpg",
+    src:"../assets/images/projects/commercial-and-residential-109-v1.jpg",
   },
   {
     projectNumber: "198",
     slug: "P-198 PROPOSED (B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/198.jpg",
+    src: "../assets/images/projects/commercial-and-residential-198-v1.jpg",
   },
   {
     projectNumber: "192",
     slug: "P-192 (G+2P+12+R+U Roof) COMMERCIAL AND RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/192.jpg",
+    src: "../assets/images/projects/commercial-and-residential-192-v1.jpg",
   },
   {
     projectNumber: "166",
     slug: "P-166 PROPOSED (B+G+P+8F+R) BUILDING",
-    src: "../assets/images/comm_&_residential/166v2.jpg",
+    src: "../assets/images/projects/commercial-and-residential-166-v1.jpg",
   },
   {
     projectNumber: "165",
     slug: "P-165 PROPOSED (G+M+7F+Gym)",
-    src: "../assets/images/comm_&_residential/165.jpg",
+    src: "../assets/images/projects/commercial-and-residential-165-v1.jpg",
   },
   {
     projectNumber: "164",
     slug: "P-164 PROPOSED (G+4F+R)",
-    src: "../assets/images/comm_&_residential/164.jpg",
+    src: "../assets/images/projects/commercial-and-residential-164-v1.jpg",
   },
 
   {
     projectNumber: "151",
     slug: "P-151 (3B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: [
-      "../assets/images/comm_&_residential/151v1.jpg",
-      "../assets/images/comm_&_residential/151v1.jpg",
-    ],
+    src:"../assets/images/projects/commercial-and-residential-151-v1.jpg",
   },
   {
     projectNumber: "155",
     slug: "P-155 (2B+G+9F) STORIES SOHO APARTMENT",
-    src: "../assets/images/comm_&_residential/155.jpg",
+    src: "../assets/images/projects/commercial-and-residential-155-v1.jpg",
   },
 
   {
     projectNumber: "149",
     slug: "P-149 (B+G+6+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/149.jpg",
+    src: "../assets/images/projects/commercial-and-residential-149-v1.jpg",
   },
   {
     projectNumber: "157",
     slug: "P-157 (B+G+4P+MC+22+R) RESIDENTIAL RETAIL BUILDING",
-    src: "../assets/images/comm_&_residential/157.jpg",
+    src: "../assets/images/projects/commercial-and-residential-157-v1.jpg",
   },
   {
     projectNumber: "143",
     slug: "P-143 (2B+G+14F) COMMERCIAL RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/143.jpg",
+    src: "../assets/images/projects/commercial-and-residential-143-v1.jpg",
   },
   {
     projectNumber: "163",
     slug: "P-163 PROPOSED G+1 ADC ABDULSALAM AL RAFI DIALYSIS CENTER",
-    src: "../assets/images/comm_&_residential/163.jpg",
+    src: "../assets/images/projects/commercial-and-residential-163-v1.jpg",
   },
   {
     projectNumber: "121",
     slug: "p-121 (B+G+7+R) Commercial & Residential Building",
-    src: "../assets/images/comm_&_residential/121.jpg",
+    src: "../assets/images/projects/commercial-and-residential-121-v1.jpg",
   },
   {
     projectNumber: "119",
     slug: "p-119 (2B+G+M+11)  Residential Buildin",
-    src: "../assets/images/comm_&_residential/119.jpg",
+    src: "../assets/images/projects/commercial-and-residential-119-v1.jpg",
   },
   {
     projectNumber: "83",
     slug: "P-083 (B+G+12) Residential Building",
-    src: "../assets/images/comm_&_residential/83.jpg",
+    src: "../assets/images/projects/commercial-and-residential-83-v1.jpg",
   },
   {
     projectNumber: "86",
     slug: "P-086 (2B+G+12) RESIDENTIAL COMMERCIAL",
-    src: "../assets/images/comm_&_residential/86.jpg",
+    src: "../assets/images/projects/commercial-and-residential-86-v1.jpg",
   },
   {
     projectNumber: "138",
     slug: "P-138 RESIDENTIAL BUILDING",
-    src: "../assets/images/comm_&_residential/138.jpg",
+    src: "../assets/images/projects/commercial-and-residential-138-v1.jpg",
   },
   {
     projectNumber: "170",
     slug: "P-170 RESIDENTIAL BUILDING (B+G+8+R)",
-    src: "../assets/images/comm_&_residential/170.jpg",
+    src: "../assets/images/projects/commercial-and-residential-170-v1.jpg",
   },
   {
     projectNumber: "174",
     slug: "P-174 RESIDENTIAL BUILDING (B+G+8+R)",
-    src: "../assets/images/comm_&_residential/174.jpg",
+    src: "../assets/images/projects/commercial-and-residential-174-v1.jpg",
   },
   {
     projectNumber: "175",
     slug: "P-175 RESIDENTIAL BUILDING (B+G+8+R)",
-    src: "../assets/images/comm_&_residential/175.jpg",
+    src: "../assets/images/projects/commercial-and-residential-175-v1.jpg",
   },
 ];
 

@@ -12,7 +12,7 @@ const images = [
   },
   {
     projectNumber: "214",
-    slug: "P-214 PROPOSED MIXED USE DEVELOPMENT",
+    slug: "P-214 RESIDENTIAL BUILDING",
     src: "../assets/images/running/under-construction-214-v1.jpg",
   },
   {
@@ -23,7 +23,7 @@ const images = [
   {
     projectNumber: "211",
     slug: "P-211 (G+2P+14F+R) RESIDENTIAL BUILDING",
-    src:"../assets/images/running/under-construction-211-v1.jpg",
+    src: "../assets/images/running/under-construction-211-v1.jpg",
   },
   {
     projectNumber: "205",
@@ -33,7 +33,7 @@ const images = [
   {
     projectNumber: "209",
     slug: "p-209 Al Habbai Headquarters",
-    src:"../assets/images/running/under-construction-209-v1.jpg",
+    src: "../assets/images/running/under-construction-209-v1.jpg",
   },
   {
     projectNumber: "208",
@@ -90,7 +90,7 @@ const images = [
   {
     projectNumber: "147",
     slug: "P-147 (B+G+8+R+U+R) HOTEL BUILDING",
-    src:"../assets/images/projects/hotel-147-v1.jpg"
+    src: "../assets/images/projects/hotel-147-v1.jpg"
   },
   {
     projectNumber: "153",
@@ -100,12 +100,12 @@ const images = [
   {
     projectNumber: "154",
     slug: "P-154 (3B+G+6) STORIES HOTEL BUILDING",
-    src:"../assets/images/projects/hotel-154-v1.jpg"
+    src: "../assets/images/projects/hotel-154-v1.jpg"
   },
   {
     projectNumber: "167",
     slug: "P-167 PROPOSED (2B+G+P+8+R) HOTEL BUILDING",
-    src:"../assets/images/projects/hotel-167-v1.jpg"
+    src: "../assets/images/projects/hotel-167-v1.jpg"
   },
   {
     projectNumber: "171",
@@ -236,7 +236,7 @@ const images = [
   {
     projectNumber: "109",
     slug: "P-109 (3B+G+4+Gym) COMMERCIAL RESIDENTIAL BUILDING",
-    src:"../assets/images/projects/commercial-and-residential-109-v1.jpg",
+    src: "../assets/images/projects/commercial-and-residential-109-v1.jpg",
   },
   {
     projectNumber: "198",
@@ -267,7 +267,7 @@ const images = [
   {
     projectNumber: "151",
     slug: "P-151 (3B+G+8+R) COMMERCIAL RESIDENTIAL BUILDING",
-    src:"../assets/images/projects/commercial-and-residential-151-v1.jpg",
+    src: "../assets/images/projects/commercial-and-residential-151-v1.jpg",
   },
   {
     projectNumber: "155",

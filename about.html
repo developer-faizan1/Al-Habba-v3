@@ -1,100 +1,75 @@
 <!doctype html>
 <html lang="en">
 
-
 <head>
-  <!-- =========================================
-       BASIC CONFIGURATION
-  ========================================== -->
+  <!-- BASIC CONFIGURATION -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="author" content="AL Habbai Contracting LLC" />
 
-  <!-- =========================================
-       SEO META TAGS
-  ========================================== -->
-  <title>About AL Habbai Contracting LLC | Dubai, UAE</title>
-
+  <!-- SEO -->
+  <title>About AL Habbai Contracting LLC | Dubai</title>
   <meta name="description"
-    content="Discover AL Habbai Contracting LLC, established in Dubai in 1993. Learn about our company history, leadership, values and construction experience across the Dubai." />
-
+    content="Discover AL Habbai Contracting LLC, established in Dubai in 1993. Learn about our company history, leadership, values and experience in construction and engineering." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-
   <link rel="canonical" href="https://alhabbaicontracting.com/about.html" />
 
-  <!-- =========================================
-       OPEN GRAPH
-  ========================================== -->
+  <!-- OPEN GRAPH -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="AL Habbai Contracting LLC" />
-
   <meta property="og:title" content="About AL Habbai Contracting LLC | Dubai, UAE" />
-
   <meta property="og:description"
     content="Explore the history, leadership, values and construction experience of AL Habbai Contracting LLC, established in Dubai in 1993." />
-
   <meta property="og:url" content="https://alhabbaicontracting.com/about.html" />
-
   <meta property="og:image" content="https://alhabbaicontracting.com/assets/images/og-about.jpg" />
-
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
-  <!-- =========================================
-       TWITTER / X
-  ========================================== -->
+  <!-- TWITTER / X -->
   <meta name="twitter:card" content="summary_large_image" />
-
   <meta name="twitter:title" content="About Us | AL Habbai Contracting LLC" />
-
   <meta name="twitter:description"
     content="Learn about AL Habbai Contracting LLC and our construction and engineering journey since 1993." />
-
   <meta name="twitter:image" content="https://alhabbaicontracting.com/assets/images/og-about.jpg" />
 
-  <!-- =========================================
-       FAVICON
-  ========================================== -->
+  <!-- PERFORMANCE -->
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <!-- =========================================
-       PERFORMANCE OPTIMIZATION
-  ========================================== -->
+  <!-- PERFORMANCE -->->
   <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />>
 
-  <!-- =========================================
-       CSS FILES
-  ========================================== -->
-
-  <!-- Global CSS -->
+  <!-- CSS -->
   <link rel="stylesheet" href="./css/global.css" />
-
-  <!-- Project Details Menu CSS -->
   <link rel="stylesheet" href="./css/projectDetailsMenu.css" />
-
-  <!-- About Page CSS -->
   <link rel="stylesheet" href="./css/about.css" />
-
-  <!-- AOS Animation CSS -->
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
-  <!-- =========================================
-       JAVASCRIPT FILES
-  ========================================== -->
+  <!-- STRUCTURED DATA: CAREERS WEBPAGE -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": "https://alhabbaicontracting.com/about.html#webpage",
+    "url": "https://alhabbaicontracting.com/about.html",
+    "name": "About AL Habbai Contracting LLC",
+    "description": "Learn about AL Habbai Contracting LLC, established in Dubai in 1993, its company history, leadership, values and construction experience.",
+    "inLanguage": "en-AE",
+    "publisher": {
+      "@id": "https://alhabbaicontracting.com/#organization"
+    }
+  }
+  </script>
 
-  <!-- AOS Animation -->
+  <!-- JS -->
   <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
-
-  <!-- Project Details Menu JS -->
   <script src="./js/projectDetailsMenu.js" defer></script>
-
-  <!-- About Page JS -->
   <script src="./js/about.js" defer></script>
 
 </head>
@@ -107,8 +82,8 @@
     <div class="nav__menu__wrapper" id="navbar">
       <div class="container">
         <nav>
-          <a href="index.html">
-            <img src="./assets/images/alhabbai-dark-logo.png" alt="Logo" />
+          <a href="./index.html" class="logo" aria-label="AL Habbai Contracting homepage">
+            <img src="./assets/images/alhabbai-dark-logo.png" alt="AL Habbai Contracting LLC" decoding="async" />
           </a>
 
           <div class="nav-links" id="navLinks">
@@ -163,9 +138,9 @@
     <div class="gl-hero">
       <div class="gl-head gl-head--hero">
         <span class="gl-eyebrow" data-gl-reveal>ABOUT US</span>
-        <h2 class="gl-title" data-gl-reveal="" style="--d: 80ms">
+        <h1 class="gl-title" data-gl-reveal="" style="--d: 80ms">
           Building with <em>Care and Quality</em>
-        </h2>
+        </h1>
         <p class="gl-sub is-in" data-gl-reveal="" style="--d: 160ms">
           We build strong, quality buildings with care and trust.
         </p>
@@ -271,7 +246,8 @@
           </div>
 
           <div class="ab-intro__img" data-parallax="0.06">
-            <img src="./assets/images/about.jpg" alt="Al Habbai Contracting Dubai" />
+            <img src="./assets/images/about.jpg" alt="AL Habbai Contracting LLC construction company in Dubai"
+              loading="lazy" decoding="async" />
           </div>
 
           <div class="ab-float-card">
@@ -480,7 +456,8 @@
             <div class="ab-ldr__block" aria-hidden="true"></div>
             <div class="ab-ldr__frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
             <div class="ab-ldr__photo" data-parallax="0.05">
-              <img src="./assets/images/gm.jpg" alt="Eng. Walid Sayed Abbas Youssef Allam, GM" />
+              <img src="./assets/images/gm.jpg"
+                alt="Eng. Walid Sayed Abbas Youssef Allam, General Manager of AL Habbai Contracting LLC" />
             </div>
             <div class="ab-ldr__badge" aria-hidden="true">
               <span><b>GM</b><small>Al Habbai Contracting</small></span>
@@ -551,9 +528,11 @@
           <h3 class="footer__text__title">Quick Links</h3>
           <ol class="footer__text">
             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
             <li><a href="./projects.html">Projects</a></li>
             <li><a href="./gallery.html">Gallery</a></li>
             <li><a href="./awardsNews.html">Awards & News</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
           </ol>
         </div>
         <div class="footer__col3">
@@ -567,6 +546,9 @@
             </li>
             <li>
               <a href="https://dms.alhabbai.app:444/dms/#/login" target="_blank">DMS</a>
+            </li>
+            <li>
+              <a href="https://alhabbaicontracting.facts.ae/#/" target="_blank">ERP</a>
             </li>
           </ol>
         </div>
@@ -673,7 +655,7 @@
     </button>
 
     <a class="fab__btn fab__btn--whatsapp"
-      href="https://wa.me/+971529049204?text=Hello%20AL%20Habbai%20Contracting%2C%20I%27d%20like%20to%20make%20an%20enquiry."
+      href="https://wa.me/971529049204?text=Hello%20AL%20Habbai%20Contracting%2C%20I%27d%20like%20to%20make%20an%20enquiry."
       target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" data-label="Chat with us">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path

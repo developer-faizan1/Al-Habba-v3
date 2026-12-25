@@ -579,6 +579,36 @@
     "longitude": 55.289808
   },
   {
+    "id": 214,
+    "projectNumber": "P-214",
+    "slug": "P-214 RESIDENTIAL BUILDING",
+    "title": "Residential Building",
+    "image": "../assets/images/running/under-construction-214-v1.jpg",
+    "images": [
+      "../assets/images/running/under-construction-214-v1.jpg",
+      "../assets/images/running/under-construction-214-v2.jpg"
+    ],
+    "client": "Mr. Ali Ahmed Mohammad Al Habbai",
+    "consultant": "M/s. Style Engineering Consultant",
+    "projectLocation": "Nad Al Shiba",
+    "startDate": "01 May 2026",
+    "completionDate": null,
+    "status": "Under Construction",
+    "projectType": "Residential Building",
+    "projectDescription": "Residential Building",
+    "projectComprisesOf": [
+      "Ground Floor",
+      "1 Parking",
+      "6 Floors",
+      "Roof Level"
+    ],
+    "fullAddress": "Nad Al Shiba, Dubai",
+    "area": "Nad Al Shiba",
+    "state": "Dubai",
+    "latitude": null,
+    "longitude": null
+  },
+  {
     "id": 212,
     "projectNumber": "P-212",
     "slug": "P-212 (G+2P+7F+R) Hotel Building",

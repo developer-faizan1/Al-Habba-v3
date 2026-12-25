@@ -2,106 +2,78 @@
 <html lang="en">
 
 <head>
-    <!-- =========================================
-       BASIC CONFIGURATION
-  ========================================== -->
+    <!-- BASIC CONFIGURATION -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="author" content="AL Habbai Contracting LLC" />
 
-    <!-- =========================================
-       SEO META TAGS
-  ========================================== -->
+    <!-- SEO -->
     <title>Contact Us | AL Habbai Contracting LLC | Dubai, UAE</title>
-
     <meta name="description"
-        content="Contact AL Habbai Contracting LLC in Dubai, UAE for construction, MEP, engineering and contracting enquiries. Get in touch with our team." />
-
+        content="Contact AL Habbai Contracting LLC in Dubai for construction, MEP, engineering and contracting enquiries. Get in touch with our team." />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-
     <link rel="canonical" href="https://alhabbaicontracting.com/contact.html" />
 
-    <!-- =========================================
-       OPEN GRAPH
-  ========================================== -->
+    <!-- OPEN GRAPH -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="AL Habbai Contracting LLC" />
-
     <meta property="og:title" content="Contact Us | AL Habbai Contracting LLC" />
-
     <meta property="og:description"
-        content="Get in touch with AL Habbai Contracting LLC for construction, MEP and engineering enquiries across the UAE." />
-
+        content="Get in touch with AL Habbai Contracting LLC for construction, MEP and engineering enquiries in Dubai." />
     <meta property="og:url" content="https://alhabbaicontracting.com/contact.html" />
-
     <meta property="og:image" content="https://alhabbaicontracting.com/assets/images/og-contact.jpg" />
-
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
 
-    <!-- =========================================
-       TWITTER / X
-  ========================================== -->
+    <!-- TWITTER / X -->
     <meta name="twitter:card" content="summary_large_image" />
-
     <meta name="twitter:title" content="Contact Us | AL Habbai Contracting LLC" />
-
     <meta name="twitter:description"
-        content="Contact our team for construction and engineering enquiries in Dubai and across the UAE." />
-
+        content="Contact our team for construction, MEP and engineering enquiries in Dubai." />
     <meta name="twitter:image" content="https://alhabbaicontracting.com/assets/images/og-contact.jpg" />
 
-    <!-- =========================================
-       FAVICON
-  ========================================== -->
+    <!-- FAVICON -->
     <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <!-- =========================================
-       PERFORMANCE OPTIMIZATION
-  ========================================== -->
+    <!-- PERFORMANCE -->
     <link rel="preconnect" href="https://unpkg.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="dns-prefetch" href="//unpkg.com" />
 
-    <!-- =========================================
-       CSS FILES
-  ========================================== -->
-
-    <!-- Global CSS -->
+    <!-- CSS -->
     <link rel="stylesheet" href="./css/global.css" />
-
-    <!-- Project Details Menu CSS -->
     <link rel="stylesheet" href="./css/projectDetailsMenu.css" />
-
-    <!-- Contact Page CSS -->
     <link rel="stylesheet" href="./css/contcat.css" />
-
-    <!-- AOS Animation CSS -->
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
-    <!-- =========================================
-       JAVASCRIPT FILES
-  ========================================== -->
+    <!-- STRUCTURED DATA: CAREERS WEBPAGE -->
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://alhabbaicontracting.com/contact.html#webpage",
+    "url": "https://alhabbaicontracting.com/contact.html",
+    "name": "Contact Us | AL Habbai Contracting LLC | Dubai",
+    "description": "Contact AL Habbai Contracting LLC in Dubai for construction, MEP, engineering and contracting enquiries.",
+    "inLanguage": "en-AE",
+    "publisher": {
+        "@id": "https://alhabbaicontracting.com/#organization"
+    }
+    }
+    </script>
 
-    <!-- AOS Animation -->
+    <!-- JS -->
     <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
-
     <!-- EmailJS SDK -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
-
-    <!-- Project Details Menu JS -->
     <script src="./js/projectDetailsMenu.js" defer></script>
-
-    <!-- Contact Page JS -->
     <script src="./js/contact.js" defer></script>
-
-    <!-- registration -->
-     <script src="./js/registration.js" defer></script>
+    <script src="./js/registration.js" defer></script>
 
 </head>
 
@@ -272,83 +244,83 @@
                         <div class="form-card">
                             <h2 class="panel-title" id="enquiry-title">Send Us an Enquiry</h2>
 
-                                <form class="form" id="enquiryForm" data-form="enquiry" method="post" novalidate
-                                    aria-labelledby="enquiry-title">
-                                    <div class="form-grid">
+                            <form class="form" id="enquiryForm" data-form="enquiry" method="post" novalidate
+                                aria-labelledby="enquiry-title">
+                                <div class="form-grid">
 
-                                        <div class="field">
-                                            <label for="enq-name">Name <span class="req" aria-hidden="true">*</span></label>
-                                            <input type="text" id="enq-name" name="name" autocomplete="name" required
-                                                minlength="2" maxlength="80" data-label="Name"
-                                                aria-describedby="enq-name-error">
-                                            <p class="field-error" id="enq-name-error" aria-live="polite"></p>
-                                        </div>
-
-                                        <div class="field">
-                                            <label for="enq-email">Email <span class="req"
-                                                    aria-hidden="true">*</span></label>
-                                            <input type="email" id="enq-email" name="email" autocomplete="email"
-                                                inputmode="email" autocapitalize="off" spellcheck="false" required
-                                                maxlength="120" data-label="Email" data-validate="email"
-                                                aria-describedby="enq-email-error">
-                                            <p class="field-error" id="enq-email-error" aria-live="polite"></p>
-                                        </div>
-
-                                        <div class="field">
-                                            <label for="enq-phone">Phone</label>
-                                            <input type="tel" id="enq-phone" name="phone" autocomplete="tel" inputmode="tel"
-                                                maxlength="20" data-label="Phone" data-validate="phone"
-                                                aria-describedby="enq-phone-error">
-                                            <p class="field-error" id="enq-phone-error" aria-live="polite"></p>
-                                        </div>
-
-                                        <div class="field">
-                                            <label for="enq-subject">Subject <span class="req"
-                                                    aria-hidden="true">*</span></label>
-                                            <input type="text" id="enq-subject" name="subject" required minlength="3"
-                                                maxlength="120" data-label="Subject" aria-describedby="enq-subject-error">
-                                            <p class="field-error" id="enq-subject-error" aria-live="polite"></p>
-                                        </div>
-
-                                        <div class="field field--full">
-                                            <label for="enq-department">Department <span class="req"
-                                                    aria-hidden="true">*</span></label>
-                                            <select id="enq-department" name="department" required data-label="Department"
-                                                data-required-message="Please select a department."
-                                                aria-describedby="enq-department-error">
-                                                <option value="" selected disabled>Select a department</option>
-                                                <option value="hr">HR</option>
-                                                <option value="tender">Tender</option>
-                                                <option value="account">Account</option>
-                                                <option value="general">General</option>
-                                            </select>
-                                            <p class="field-error" id="enq-department-error" aria-live="polite"></p>
-                                        </div>
-
-                                        <div class="field field--full">
-                                            <label for="enq-message">Message <span class="req"
-                                                    aria-hidden="true">*</span></label>
-                                            <textarea id="enq-message" name="message" rows="6" required minlength="10"
-                                                maxlength="2000" data-label="Message"
-                                                aria-describedby="enq-message-error"></textarea>
-                                            <p class="field-error" id="enq-message-error" aria-live="polite"></p>
-                                        </div>
-
+                                    <div class="field">
+                                        <label for="enq-name">Name <span class="req" aria-hidden="true">*</span></label>
+                                        <input type="text" id="enq-name" name="name" autocomplete="name" required
+                                            minlength="2" maxlength="80" data-label="Name"
+                                            aria-describedby="enq-name-error">
+                                        <p class="field-error" id="enq-name-error" aria-live="polite"></p>
                                     </div>
 
-                                    <button type="submit" class="btn" data-loading-text="Sending&hellip;">
-                                        <span class="btn__label">Submit Enquiry</span>
-                                        <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                                            aria-hidden="true">
-                                            <line x1="5" y1="12" x2="19" y2="12" />
-                                            <polyline points="12 5 19 12 12 19" />
-                                        </svg>
-                                        <span class="btn__spinner" aria-hidden="true"></span>
-                                    </button>
+                                    <div class="field">
+                                        <label for="enq-email">Email <span class="req"
+                                                aria-hidden="true">*</span></label>
+                                        <input type="email" id="enq-email" name="email" autocomplete="email"
+                                            inputmode="email" autocapitalize="off" spellcheck="false" required
+                                            maxlength="120" data-label="Email" data-validate="email"
+                                            aria-describedby="enq-email-error">
+                                        <p class="field-error" id="enq-email-error" aria-live="polite"></p>
+                                    </div>
 
-                                    <div class="form-status" data-status></div>
-                                </form>
+                                    <div class="field">
+                                        <label for="enq-phone">Phone</label>
+                                        <input type="tel" id="enq-phone" name="phone" autocomplete="tel" inputmode="tel"
+                                            maxlength="20" data-label="Phone" data-validate="phone"
+                                            aria-describedby="enq-phone-error">
+                                        <p class="field-error" id="enq-phone-error" aria-live="polite"></p>
+                                    </div>
+
+                                    <div class="field">
+                                        <label for="enq-subject">Subject <span class="req"
+                                                aria-hidden="true">*</span></label>
+                                        <input type="text" id="enq-subject" name="subject" required minlength="3"
+                                            maxlength="120" data-label="Subject" aria-describedby="enq-subject-error">
+                                        <p class="field-error" id="enq-subject-error" aria-live="polite"></p>
+                                    </div>
+
+                                    <div class="field field--full">
+                                        <label for="enq-department">Department <span class="req"
+                                                aria-hidden="true">*</span></label>
+                                        <select id="enq-department" name="department" required data-label="Department"
+                                            data-required-message="Please select a department."
+                                            aria-describedby="enq-department-error">
+                                            <option value="" selected disabled>Select a department</option>
+                                            <option value="hr">HR</option>
+                                            <option value="tender">Tender</option>
+                                            <option value="account">Account</option>
+                                            <option value="general">General</option>
+                                        </select>
+                                        <p class="field-error" id="enq-department-error" aria-live="polite"></p>
+                                    </div>
+
+                                    <div class="field field--full">
+                                        <label for="enq-message">Message <span class="req"
+                                                aria-hidden="true">*</span></label>
+                                        <textarea id="enq-message" name="message" rows="6" required minlength="10"
+                                            maxlength="2000" data-label="Message"
+                                            aria-describedby="enq-message-error"></textarea>
+                                        <p class="field-error" id="enq-message-error" aria-live="polite"></p>
+                                    </div>
+
+                                </div>
+
+                                <button type="submit" class="btn" data-loading-text="Sending&hellip;">
+                                    <span class="btn__label">Submit Enquiry</span>
+                                    <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg>
+                                    <span class="btn__spinner" aria-hidden="true"></span>
+                                </button>
+
+                                <div class="form-status" data-status></div>
+                            </form>
                         </div>
                     </div>
 
@@ -731,9 +703,11 @@
                     <h3 class="footer__text__title">Quick Links</h3>
                     <ol class="footer__text">
                         <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
                         <li><a href="./projects.html">Projects</a></li>
                         <li><a href="./gallery.html">Gallery</a></li>
                         <li><a href="./awardsNews.html">Awards & News</a></li>
+                        <li><a href="./contact.html">Contact Us</a></li>
                     </ol>
                 </div>
                 <div class="footer__col3">
@@ -748,6 +722,9 @@
                         </li>
                         <li>
                             <a href="https://dms.alhabbai.app:444/dms/#/login" target="_blank">DMS</a>
+                        </li>
+                        <li>
+                            <a href="https://alhabbaicontracting.facts.ae/#/" target="_blank">ERP</a>
                         </li>
                     </ol>
                 </div>

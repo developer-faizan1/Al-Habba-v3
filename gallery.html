@@ -3,100 +3,77 @@
 
 
 <head>
-  <!-- =========================================
-       BASIC CONFIGURATION
-  ========================================== -->
+  <!-- BASIC CONFIGURATION -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="author" content="AL Habbai Contracting LLC" />
 
-  <!-- =========================================
-       SEO META TAGS
-  ========================================== -->
+  <!-- SEO -->
   <title>Project Gallery | AL Habbai Contracting LLC | Dubai</title>
-
   <meta name="description"
-    content="Explore the photo gallery of AL Habbai Contracting LLC, showcasing construction projects, engineering works, MEP services and company activities across the UAE." />
-
+    content="Explore the project gallery of AL Habbai Contracting LLC, featuring construction projects, engineering works, MEP services and company activities in Dubai." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-
   <link rel="canonical" href="https://alhabbaicontracting.com/gallery.html" />
 
-  <!-- =========================================
-       OPEN GRAPH
-  ========================================== -->
+  <!-- OPEN GRAPH -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="AL Habbai Contracting LLC" />
-
   <meta property="og:title" content="Project Gallery | AL Habbai Contracting LLC" />
-
   <meta property="og:description"
-    content="View construction projects, engineering works and company activities in the AL Habbai Contracting gallery." />
-
+    content="Explore construction projects, engineering works and MEP activities by AL Habbai Contracting LLC in Dubai." />
   <meta property="og:url" content="https://alhabbaicontracting.com/gallery.html" />
-
   <meta property="og:image" content="https://alhabbaicontracting.com/assets/images/og-gallery.jpg" />
-
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
-  <!-- =========================================
-       TWITTER / X
-  ========================================== -->
+  <!-- TWITTER / X -->
   <meta name="twitter:card" content="summary_large_image" />
-
   <meta name="twitter:title" content="Project Gallery | AL Habbai Contracting LLC" />
-
   <meta name="twitter:description"
-    content="Explore our construction projects, engineering works and company gallery across the UAE." />
-
+    content="Discover construction projects, engineering works and MEP activities by AL Habbai Contracting LLC in Dubai." />
   <meta name="twitter:image" content="https://alhabbaicontracting.com/assets/images/og-gallery.jpg" />
 
-  <!-- =========================================
-       FAVICON
-  ========================================== -->
+  <!-- FAVICON -->
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <!-- =========================================
-       PERFORMANCE OPTIMIZATION
-  ========================================== -->
+  <!-- PERFORMANCE -->
   <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="dns-prefetch" href="//unpkg.com" />
 
-  <!-- =========================================
-       CSS FILES
-  ========================================== -->
-
-  <!-- Global CSS -->
+  <!-- CSS -->
   <link rel="stylesheet" href="./css/global.css" />
-
-  <!-- Project Details Menu CSS -->
   <link rel="stylesheet" href="./css/projectDetailsMenu.css" />
-
-  <!-- Gallery Page CSS -->
   <link rel="stylesheet" href="./css/gallery.css" />
-
-  <!-- AOS Animation CSS -->
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- STRUCTURED DATA: CAREERS WEBPAGE -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://alhabbaicontracting.com/gallery.html#webpage",
+        "url": "https://alhabbaicontracting.com/gallery.html",
+        "name": "Project Gallery | AL Habbai Contracting LLC",
+        "description": "Explore the project gallery of AL Habbai Contracting LLC, featuring construction projects, engineering works, MEP services and company activities in Dubai.",
+        "inLanguage": "en-AE",
+        "publisher": {
+          "@id": "https://alhabbaicontracting.com/#organization"
+        }
+      }
+    </script>
 
   <!-- =========================================
        JAVASCRIPT FILES
   ========================================== -->
-
-  <!-- AOS Animation -->
   <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
-
-  <!-- Project Details Menu JS -->
   <script src="./js/projectDetailsMenu.js" defer></script>
-
-  <!-- Gallery Page JS -->
   <script src="./js/gallery.js" defer></script>
-
 </head>
 
 
@@ -107,8 +84,8 @@
     <div class="nav__menu__wrapper" id="navbar">
       <div class="container">
         <nav>
-          <a href="index.html">
-            <img src="./assets/images/alhabbai-dark-logo.png" alt="Logo" />
+          <a href="./index.html" class="logo" aria-label="AL Habbai Contracting homepage">
+            <img src="./assets/images/alhabbai-dark-logo.png" alt="AL Habbai Contracting LLC" decoding="async" />
           </a>
 
           <div class="nav-links" id="navLinks">
@@ -212,7 +189,8 @@
         </svg>
       </button>
       <figure class="gl-lb__figure">
-        <img class="gl-lb__img" id="lightboxImage" alt="" draggable="false" />
+        <img class="gl-lb__img" id="lightboxImage" alt="Construction project by AL Habbai Contracting in Dubai"
+          draggable="false" />
       </figure>
       <div class="gl-lb__loader" aria-hidden="true"></div>
       <button class="gl-lb__btn gl-lb__nav" id="nextBtn" type="button" aria-label="Next photo">
@@ -238,9 +216,11 @@
           <h3 class="footer__text__title">Quick Links</h3>
           <ol class="footer__text">
             <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
             <li><a href="./projects.html">Projects</a></li>
             <li><a href="./gallery.html">Gallery</a></li>
             <li><a href="./awardsNews.html">Awards & News</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
           </ol>
         </div>
         <div class="footer__col3">
@@ -255,6 +235,9 @@
             <li>
               <a href="https://dms.alhabbai.app:444/dms/#/login" target="_blank">DMS</a>
             </li>
+            <li>
+              <a href="https://alhabbaicontracting.facts.ae/#/" target="_blank">ERP</a>
+            </li>
           </ol>
         </div>
         <div class="footer__col4">
@@ -266,7 +249,7 @@
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                 <polyline points="22,6 12,13 2,6" />
               </svg>
-               <a href="mailto:habbai@alhabbai.ae"> habbai@alhabbai.ae</a>
+              <a href="mailto:habbai@alhabbai.ae"> habbai@alhabbai.ae</a>
             </li>
             <li class="footer__img__info_wrapper">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
@@ -359,15 +342,15 @@
       </svg>
     </button>
 
-    <a class="fab__btn fab__btn--whatsapp"
-      href="https://wa.me/+971529049204?text=Hello%20AL%20Habbai%20Contracting%2C%20I%27d%20like%20to%20make%20an%20enquiry."
+    <aclass="fab__btn fab__btn--whatsapp"
+      href="https://wa.me/971529049204?text=Hello%20AL%20Habbai%20Contracting%2C%20I%27d%20like%20to%20make%20an%20enquiry."
       target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" data-label="Chat with us">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path
           d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.2-3.58.94.96-3.49-.22-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.52 0 4.9.99 6.68 2.77a9.4 9.4 0 0 1 2.77 6.69c0 5.21-4.24 9.45-9.45 9.45zM20.52 3.45A11.4 11.4 0 0 0 12.05 0C5.73 0 .59 5.14.59 11.46c0 2.02.53 3.99 1.53 5.73L.5 23.5l6.46-1.69a11.44 11.44 0 0 0 5.09 1.2h.01c6.32 0 11.46-5.14 11.46-11.46 0-3.06-1.19-5.94-3.36-8.1z"
           transform="translate(.4 .25) scale(.98)" />
       </svg>
-    </a>
+      </aclass=>
   </div>
 </body>
 
